@@ -1,0 +1,2606 @@
+{
+  "titulo_examen": "Banco de Preguntas del Método de la Ovulación Billings® (MOB)",
+  "instrucciones": "Seleccione la(s) opción(es) que considere correcta(s). Pueden existir múltiples respuestas correctas.",
+  "preguntas": [
+    {
+      "id": 1,
+      "pregunta": "¿Cuál es el intervalo de días aceptado como normal entre la ovulación y el inicio de la menstruación, si no ha ocurrido un embarazo, según el Dr. J. J. Billings, ajustando las observaciones de Ogino y Knaus?",
+      "opciones": [
+        "A) Exactamente 14 días.",
+        "B) De 12 a 16 días.",
+        "C) De 11 a 16 días.",
+        "D) Un mínimo de 18 días.",
+        "E) Menos de 11 días."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "Se acepta un intervalo de 11 a 16 días como los límites de la normalidad para el inicio de la menstruación después de la ovulación, si no hay embarazo. Un intervalo más corto indica que el mecanismo ovulatorio no ha funcionado normalmente, resultando en un ciclo infértil."
+    },
+    {
+      "id": 2,
+      "pregunta": "El método de la Temperatura Corporal Basal (TCB) presenta varias debilidades significativas para la identificación precisa de la ovulación. ¿Cuáles de las siguientes son debilidades reportadas?",
+      "opciones": [
+        "A) La elevación de la temperatura siempre ocurre exactamente 24 horas después de la ovulación.",
+        "B) La elevación de la temperatura puede ser provocada por infecciones recurrentes como resfríos o gripe.",
+        "C) La ovulación puede ocurrir sin ningún efecto observable en el registro de la temperatura.",
+        "D) En la lactancia o premenopausia, la temperatura no puede dar una señal positiva de infertilidad.",
+        "E) La temperatura se mantiene alta durante la fase preovulatoria."
+      ],
+      "respuestas_correctas": ["B", "C", "D"],
+      "explicacion": "La elevación de la temperatura no es específica de la ovulación y puede ser causada por infecciones. Además, se ha observado que la ovulación puede identificarse midiendo hormonas sin efecto observable en la TCB. En circunstancias donde la ovulación se retrasa o cesa (lactancia, premenopausia, menopausia), la temperatura no indica infertilidad."
+    },
+    {
+      "id": 3,
+      "pregunta": "Según el MOB, el Patrón Básico Infértil (PBI) está asociado con ciertos niveles hormonales ováricos. ¿Cuáles son estos niveles?",
+      "opciones": [
+        "A) Altos niveles de Estrógeno (E) y bajos niveles de Progesterona (P).",
+        "B) Bajos niveles de Estrógeno (E) y altos niveles de Progesterona (P).",
+        "C) Bajos niveles de ambas hormonas, Estrógeno y Progesterona.",
+        "D) Altos niveles de ambas hormonas, Estrógeno y Progesterona.",
+        "E) Fluctuaciones rápidas e impredecibles de Progesterona."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "El PBI se corresponde con un nivel bajo (básico) de las hormonas ováricas, estrógenos y progesterona, que son formadas por los ovarios. El 'sin sangrado' usualmente significa que los niveles de estrógeno son bajos."
+    },
+    {
+      "id": 4,
+      "pregunta": "La Regla de la Cúspide se aplica en el Método de la Ovulación Billings® para evitar el embarazo. ¿Por qué es necesario evitar las relaciones sexuales durante los tres días posteriores a la Cúspide?",
+      "opciones": [
+        "A) Para permitir que la progesterona disminuya y se active el cérvix.",
+        "B) Porque el óvulo liberado puede sobrevivir hasta 4 días después de la Cúspide.",
+        "C) Porque la ovulación puede ocurrir en el Día Cúspide, al día siguiente o hasta el segundo día después de la Cúspide.",
+        "D) Para considerar el tiempo máximo de supervivencia del óvulo, que es de 24 horas.",
+        "E) Porque el moco G tarda 72 horas en ocluir completamente el cérvix."
+      ],
+      "respuestas_correctas": ["C", "D"],
+      "explicacion": "La ovulación puede ocurrir en el Día Cúspide, al día siguiente o hasta 48 horas después (Día 2 post Cúspide). El tercer día se cuenta para considerar la supervivencia del óvulo, cuyo tiempo de vida es de 24 horas."
+    },
+    {
+      "id": 5,
+      "pregunta": "El Método de la Ovulación Billings® (MOB) se considera un monitor de la salud reproductiva. ¿Cuáles de las siguientes anomalías o patrones inusuales en la gráfica podrían indicar la necesidad de una investigación médica?",
+      "opciones": [
+        "A) Fase lútea corta de manera persistente (10 días o menos).",
+        "B) Actividad folicular sin Cúspide.",
+        "C) Ciclos de duración regular (entre 25 y 36 días).",
+        "D) Sangrado o manchado durante la fase lútea.",
+        "E) Ausencia de sangrado (amenorrea) sin causa conocida (embarazo, lactancia)."
+      ],
+      "respuestas_correctas": ["A", "B", "D", "E"],
+      "explicacion": "Patrones anormales como una fase lútea corta o deficiente, actividad folicular sin Cúspide, sangrado o manchado durante la fase lútea, o la ausencia de sangrado sin explicación, revelan disfunción hormonal y justifican una derivación médica."
+    },
+    {
+      "id": 6,
+      "pregunta": "¿Qué es el Patrón Básico Infértil (PBI) y dónde ocurre en el ciclo, asumiendo una respuesta cervical normal?",
+      "opciones": [
+        "A) Un patrón sin cambios de flujo que se observa únicamente en la fase lútea.",
+        "B) Un patrón sin cambios de sequedad o flujo observado en la fase posterior a la menstruación (preovulatoria).",
+        "C) El tiempo de máxima fertilidad alrededor de la Cúspide.",
+        "D) Un patrón de fertilidad cambiante que progresa hacia la ovulación.",
+        "E) La fase donde los espermatozoides sobreviven 3-5 días."
+      ],
+      "respuestas_correctas": ["B"],
+      "explicacion": "El PBI es el patrón sin cambios de sensación y/o flujo que se produce en la fase preovulatoria, después de la menstruación, indicando ovarios inactivos y bajos niveles de hormonas."
+    },
+    {
+      "id": 7,
+      "pregunta": "Para una mujer con un PBI de flujo (patrón sin cambios de flujo), en un ciclo de duración promedio (menor a 35 días), ¿cuántos ciclos de registro se necesitan para establecer este PBI y poder aplicar las Reglas de los Primeros Días (RPD)?",
+      "opciones": [
+        "A) Un solo ciclo, ya que el PBI es inmediatamente infértil.",
+        "B) Tres ciclos de duración promedio.",
+        "C) Al menos dos semanas de registro con abstinencia.",
+        "D) Seis meses de registro continuo.",
+        "E) No se necesita registro, ya que la ausencia de sequedad indica fertilidad continua."
+      ],
+      "respuestas_correctas": ["B"],
+      "explicacion": "En ciclos menores a 35 días, se necesita estudiar tres ciclos de duración promedio para asegurarse de que ese flujo no tiene cambios (PBI de flujo) y por lo tanto aplicar las Reglas de los Primeros Días. El PBI seco, en cambio, es identificable inmediatamente."
+    },
+    {
+      "id": 8,
+      "pregunta": "Cuando una mujer con un ciclo largo (ovulación retrasada) está aprendiendo a reconocer un nuevo PBI de flujo o PBI combinado, ¿cuánto tiempo de registro con abstinencia se requiere para establecer ese patrón sin cambios?",
+      "opciones": [
+        "A) Un ciclo completo (hasta la menstruación).",
+        "B) Mínimo dos semanas (14-15 días) de registro sin contacto genital y sin sangrado.",
+        "C) Tres ciclos consecutivos para confirmar la infertilidad.",
+        "D) Seis ciclos, si el PBI es combinado.",
+        "E) Hasta que el médico confirme bajos niveles de estrógeno."
+      ],
+      "respuestas_correctas": ["B"],
+      "explicacion": "Cuando la ovulación se retrasa, generalmente es identificable un PBI con dos semanas de registro con abstinencia y donde no ha habido un sangrado. Dos semanas de observaciones sin contacto genital pueden establecer un PBI de flujo en ciclos largos."
+    },
+    {
+      "id": 9,
+      "pregunta": "¿Cuál es la observación más importante que debe realizar la mujer para el registro diario en el Método de la Ovulación Billings®?",
+      "opciones": [
+        "A) La apariencia visual del moco cervical en el papel higiénico.",
+        "B) La medición diaria de la Temperatura Corporal Basal (TCB).",
+        "C) La sensación experimentada en la vulva al moverse.",
+        "D) El tamaño de los coágulos durante la menstruación.",
+        "E) La hora exacta de la relación sexual."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "La observación más importante es la sensación experimentada en la vulva, mientras la mujer realiza sus actividades diarias normales. La sensación es clave porque la mujer puede estar consciente de ella durante todo el día, a diferencia de las observaciones visuales."
+    },
+    {
+      "id": 10,
+      "pregunta": "En el contexto de la fase preovulatoria, si una pareja desea evitar el embarazo y tuvo relaciones sexuales la noche anterior, ¿cómo debe registrarse el día siguiente, asumiendo que el fluido seminal puede confundir la observación?",
+      "opciones": [
+        "A) Con el símbolo de seca (|) si no ve moco.",
+        "B) Con el símbolo de fertilidad potencial (o) si siente algo de humedad.",
+        "C) Con el símbolo de día no disponible para relaciones (O).",
+        "D) Se ignora la observación y se registra el PBI normal.",
+        "E) Se anota la R (Relación) y se aplica la Regla 2 RPD."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "Si una pareja tuvo relaciones sexuales en el PBI, al día siguiente la mujer notará una sensación diferente o flujo. No sabrá si es fluido seminal o comienzo de fertilidad. Este día no está disponible para relaciones sexuales y se usa el símbolo 'O'."
+    },
+    {
+      "id": 11,
+      "pregunta": "Identifique las funciones principales del moco cervical tipo G (moco G), producido bajo niveles bajos de estrógenos.",
+      "opciones": [
+        "A) Ocluir el cérvix, impidiendo la entrada de espermatozoides.",
+        "B) Filtrar y seleccionar espermatozoides de buena calidad.",
+        "C) Servir como vehículo de transporte rápido para los espermatozoides.",
+        "D) Proteger el cuerpo contra infecciones.",
+        "E) Producir la sensación resbalosa en la vulva."
+      ],
+      "respuestas_correctas": ["A", "D"],
+      "explicacion": "El moco G ocluye el cérvix cuando los niveles de estrógeno son bajos, evitando que los espermatozoides entren al útero. Además, protege al cuerpo de las infecciones."
+    },
+    {
+      "id": 12,
+      "pregunta": "Una mujer experimentada en el MOB identifica el 'Día Cúspide' en su registro. ¿Qué criterios de identificación deben haberse cumplido para reconocer positivamente la Cúspide?",
+      "opciones": [
+        "A) Se registra el primer día de sensación mojada o resbalosa.",
+        "B) La sensación resbalosa debe ser precedida por un patrón cambiante en desarrollo de duración variable.",
+        "C) Es el último día de sensación resbalosa experimentado en la vulva.",
+        "D) Debe ser seguido por un cambio bien definido a una sensación 'no más resbalosa' (seca o pegajosa).",
+        "E) La aparición de dolor ovulatorio (mittelschmerz)."
+      ],
+      "respuestas_correctas": ["B", "C", "D"],
+      "explicacion": "La Cúspide es el último día de sensación resbalosa que ha sido precedido por un patrón de moco en desarrollo de duración variable, y es seguido por un cambio definido a no más resbalosa. El reconocimiento es retrospectivo."
+    },
+    {
+      "id": 13,
+      "pregunta": "El método del Ritmo se basaba en el conteo de días. ¿Cuál era el error principal de este método, que el MOB busca corregir?",
+      "opciones": [
+        "A) Asumir que el tiempo de supervivencia del óvulo era de 48 horas.",
+        "B) Basar la predicción en el inicio de la menstruación en lugar de la ovulación.",
+        "C) Imaginar que los ciclos siempre tendrán aproximadamente la misma longitud.",
+        "D) Restar nueve días al ciclo menstrual más corto registrado por la mujer.",
+        "E) Confiar en la sensación vulvar en lugar de los cálculos hormonales."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "El error principal del Método del Ritmo es 'pensar rítmicamente' (contar días), asumiendo que los ciclos siempre tendrán aproximadamente la misma longitud. El MOB se enfoca en la secreción de moco para definir el tiempo real de la ovulación, que es el evento fundamental."
+    },
+    {
+      "id": 14,
+      "pregunta": "En un ciclo fértil normal, ¿cuál es el tiempo máximo de supervivencia que tiene el óvulo después de ser liberado del ovario?",
+      "opciones": [
+        "A) De 3 a 5 días.",
+        "B) 12 horas.",
+        "C) 24 horas.",
+        "D) 48 horas.",
+        "E) 72 horas."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "El tiempo de supervivencia del óvulo es de 24 horas. Este es un factor crítico para determinar la duración de la fase fértil post-ovulatoria."
+    },
+    {
+      "id": 15,
+      "pregunta": "¿Qué distingue principalmente un patrón de fertilidad de un patrón de infertilidad en la gráfica del MOB?",
+      "opciones": [
+        "A) La infertilidad es seca; la fertilidad es siempre mojada.",
+        "B) La infertilidad es un patrón sin cambios; la fertilidad es un patrón cambiante en desarrollo.",
+        "C) La infertilidad se produce antes de la ovulación; la fertilidad después.",
+        "D) La fertilidad es siempre el patrón de sensación resbalosa.",
+        "E) La infertilidad se grafica con 'I' y la fertilidad con 'o'."
+      ],
+      "respuestas_correctas": ["B"],
+      "explicacion": "El patrón de fertilidad es un patrón cambiante, con sensaciones y apariencias que evolucionan. El patrón de infertilidad (PBI) es un patrón sin cambios, que permanece igual día tras día."
+    },
+    {
+      "id": 16,
+      "pregunta": "La Regla 3 de los Primeros Días (RPD) es 'Espere y vea'. ¿Cuál es el procedimiento y la razón para aplicar esta regla cuando ocurre una interrupción del PBI que no conduce a la Cúspide?",
+      "opciones": [
+        "A) Se reanudan las relaciones inmediatamente, ya que solo el PBI seco es infértil.",
+        "B) Se espera el regreso del PBI y se cuenta 3 días de PBI antes de reanudar las relaciones sexuales en la cuarta noche.",
+        "C) Se aplica la Regla de la Cúspide inmediatamente después del cambio.",
+        "D) Se espera la menstruación para determinar la infertilidad anterior.",
+        "E) Se espera el regreso del PBI por un solo día y se reanudan las relaciones en la segunda noche."
+      ],
+      "respuestas_correctas": ["B"],
+      "explicacion": "La Regla 3 se aplica ante una interrupción del PBI. Si esta interrupción no progresa a Cúspide, la mujer espera el regreso del PBI. Se cuentan 3 días de PBI (1, 2, 3) para permitir que los estrógenos se estabilicen en un nivel basal bajo antes de reanudar las relaciones en la cuarta noche, aplicando la Regla 2 RPD."
+    },
+    {
+      "id": 17,
+      "pregunta": "Una pareja que desea lograr el embarazo debe aplicar las Reglas del MOB de manera específica. ¿Cuáles son las recomendaciones principales para maximizar la concepción?",
+      "opciones": [
+        "A) Tener relaciones sexuales únicamente el Día Cúspide.",
+        "B) Aplicar las Reglas de los Primeros Días (RPD) al PBI.",
+        "C) Posponga las relaciones sexuales hasta que note la sensación resbalosa en la vulva.",
+        "D) Tener relaciones sexuales mientras el moco resbaloso es obvio y durante uno o dos días después de la Cúspide.",
+        "E) Tener relaciones sexuales en días alternos durante todo el ciclo, incluyendo el PBI."
+      ],
+      "respuestas_correctas": ["B", "C", "D"],
+      "explicacion": "La pareja debe aplicar las RPD para reconocer el cambio hacia el patrón fértil. Deben posponer las relaciones hasta que aparezca la sensación resbalosa. Los días de sensación resbalosa y uno o dos días después de la Cúspide ofrecen la mejor oportunidad de concepción."
+    },
+    {
+      "id": 18,
+      "pregunta": "En el contexto de la anticoncepción hormonal, ¿cuáles son los principales mecanismos de acción para prevenir el embarazo?",
+      "opciones": [
+        "A) Estimular la producción de moco S, creando un ambiente favorable para los espermatozoides.",
+        "B) Espesar el moco cervical para impedir la movilidad de los espermatozoides.",
+        "C) Evitar la ovulación.",
+        "D) Interferir con el desarrollo del endometrio para impedir la implantación.",
+        "E) Reducir los niveles de Progesterona en el ciclo."
+      ],
+      "respuestas_correctas": ["B", "C", "D"],
+      "explicacion": "El objetivo principal de estos anticonceptivos es evitar la ovulación. También impiden la implantación de un óvulo fertilizado al interferir con el desarrollo del endometrio, y hacen que el moco cervical se espese, impidiendo la movilidad espermática."
+    },
+    {
+      "id": 19,
+      "pregunta": "Según el MOB, ¿de dónde proviene el flujo que constituye un Patrón Básico Infértil (PBI) de flujo sin cambios en un ciclo de hasta 35 días?",
+      "opciones": [
+        "A) Del moco P, que es esencialmente infértil.",
+        "B) Del desprendimiento de las paredes vaginales por estrógenos ligeramente elevados.",
+        "C) Del tapón de moco G, que se empieza a desprender.",
+        "D) De la actividad de las Bolsas de Shaw.",
+        "E) Exclusivamente del fluido seminal remanente."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "En un ciclo de hasta 35 días, el flujo del PBI de flujo sin cambios proviene del desprendimiento de la parte baja del tapón de moco G debido a la ligera estimulación de estrógenos."
+    },
+    {
+      "id": 20,
+      "pregunta": "La mujer que está amamantando (lactancia) experimenta un periodo de infertilidad prolongada debido a los bajos niveles de estrógeno. ¿Qué reglas del MOB son las más aplicadas en esta etapa, si la pareja desea evitar el embarazo?",
+      "opciones": [
+        "A) Solamente la Regla de la Cúspide.",
+        "B) Las Reglas del Método de la Ovulación Billings® apropiadas a los ciclos largos.",
+        "C) Únicamente la Regla 1 de los Primeros Días.",
+        "D) Las Reglas del Método de la Ovulación Billings® para el logro del embarazo.",
+        "E) La abstinencia total hasta el destete."
+      ],
+      "respuestas_correctas": ["B"],
+      "explicacion": "Durante el período prolongado de infertilidad de la lactancia, la pareja utiliza las Reglas del MOB apropiadas para los ciclos largos (PBI, Regla 2 RPD, Regla 3 RPD), ya que la ovulación está retrasada."
+    },
+    {
+      "id": 21,
+      "pregunta": "Mencione los tres indicadores naturales de la ovulación que se enseñan a las mujeres en el MOB, además de la Cúspide.",
+      "opciones": [
+        "A) Presión mamaria y dolor de cabeza.",
+        "B) Temperatura Corporal Basal alta.",
+        "C) Sensación de la Cúspide (último día resbaloso).",
+        "D) Suavidad e hinchazón vulvar (edema vulvar).",
+        "E) Drenaje linfático que provoca agrandamiento del ganglio linfático en la ingle."
+      ],
+      "respuestas_correctas": ["C", "D", "E"],
+      "explicacion": "Los indicadores naturales de la ovulación que se enseñan son: el síntoma Cúspide, la suavidad e hinchazón vulvar, y el signo del ganglio linfático en la ingle."
+    },
+    {
+      "id": 22,
+      "pregunta": "¿Cuál es la función del moco tipo P, que se hace presente muy cerca de la ovulación y contribuye al tiempo de máxima fertilidad?",
+      "opciones": [
+        "A) Impide la implantación del óvulo fertilizado.",
+        "B) Es el responsable directo de la sensación seca.",
+        "C) Contribuye a la sensación resbalosa y facilita la supervivencia de los espermatozoides.",
+        "D) Disuelve el tapón de moco G-.",
+        "E) Es el responsable de la elevación de la temperatura."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "La sensación resbalosa experimentada en la vulva es evidencia biológica de alta fertilidad por la presencia de moco S y especialmente de moco P muy cerca de la ovulación. El moco P es clave para la fertilidad y la supervivencia de los espermatozoides."
+    },
+    {
+      "id": 23,
+      "pregunta": "Si una mujer está en su PBI seco (PBI de sequedad), ¿cuál es el tiempo de supervivencia espermática si la pareja tiene relaciones sexuales?",
+      "opciones": [
+        "A) 3 a 5 días.",
+        "B) Hasta 2 días.",
+        "C) Máximo 5 días.",
+        "D) Muy corta (son rápidamente destruidos).",
+        "E) 7 días."
+      ],
+      "respuestas_correctas": ["D"],
+      "explicacion": "Durante el PBI, la supervivencia espermática es muy corta y los espermatozoides son incapaces de fertilizar un óvulo porque el cérvix está totalmente cerrado con un moco espeso (Moco G-)."
+    },
+    {
+      "id": 24,
+      "pregunta": "Al inicio del ciclo, ¿cuál es la razón por la que se debe aplicar la Regla 1 de los Primeros Días, que es evitar las relaciones sexuales durante los días de fuerte sangrado menstrual?",
+      "opciones": [
+        "A) Para evitar infecciones, debido a la apertura del cérvix.",
+        "B) Para prevenir la sobrecarga del endometrio.",
+        "C) Porque el sangrado menstrual podría ocultar el flujo mucoso fértil.",
+        "D) Para garantizar la supervivencia del óvulo.",
+        "E) Porque la ovulación siempre se retrasa si hay sangrado fuerte."
+      ],
+      "respuestas_correctas": ["A", "C"],
+      "explicacion": "Se evita el contacto genital durante el sangrado menstrual fuerte porque la ovulación puede producirse bastante temprano en el ciclo y el sangrado podría ocultar el flujo mucoso. También se evita por higiene y para prevenir infecciones."
+    },
+    {
+      "id": 25,
+      "pregunta": "¿Cuál es el rol de la hormona Luteinizante (LH) en el ciclo fértil, según los fundamentos científicos del MOB?",
+      "opciones": [
+        "A) Estimular el crecimiento y desarrollo del folículo.",
+        "B) Es responsable de la ovulación, ya que inicia la ruptura del folículo.",
+        "C) Es responsable de la formación del cuerpo lúteo.",
+        "D) Causa el ascenso de la progesterona que permite identificar la Cúspide.",
+        "E) Promueve la proliferación del endometrio."
+      ],
+      "respuestas_correctas": ["B", "C", "D"],
+      "explicacion": "La LH es responsable de la ovulación, ya que inicia la ruptura del folículo. También es responsable de la formación del cuerpo lúteo y su aumento antes de la ovulación prepara al folículo para la liberación. El aumento de LH causa un aumento en la progesterona."
+    },
+    {
+      "id": 26,
+      "pregunta": "En un PBI de sequedad, el símbolo utilizado es la línea vertical (|). Si el PBI es de flujo sin cambios, ¿cuál es el símbolo utilizado antes de la Cúspide?",
+      "opciones": [
+        "A) El círculo sin relleno (o).",
+        "B) El punto (•).",
+        "C) El igual (=).",
+        "D) El círculo con una 'R'.",
+        "E) La 'X' de la Cúspide."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "El PBI de flujo sin cambios, que indica infertilidad preovulatoria, se grafica con el símbolo igual (=). La línea vertical (|) se usa para seca, sin sentir ni ver nada."
+    },
+    {
+      "id": 27,
+      "pregunta": "Los estudios realizados por el Profesor Erik Odeblad revelaron información crucial sobre el moco cervical. ¿Qué contribuciones importantes hizo Odeblad a la validación del MOB?",
+      "opciones": [
+        "A) El desarrollo del Monitor Ovárico para medir hormonas en orina.",
+        "B) La explicación de cómo el moco G ocluye el cérvix en infertilidad.",
+        "C) El estudio de la estructura y el rol de los diferentes tipos de moco cervical (G, L, S, P).",
+        "D) La explicación de la función de las Bolsas de Shaw y su impacto en la sensación vulvar post-Cúspide.",
+        "E) La demostración de que la ovulación siempre ocurre el día 14."
+      ],
+      "respuestas_correctas": ["B", "C", "D"],
+      "explicacion": "El Profesor Odeblad estudió a profundidad el rol del cérvix y la fertilidad, explicando cómo el moco G ocluye el cérvix. Sus estudios sobre los mocos L, S, y P, y la actividad de las Bolsas de Shaw validaron las reglas del MOB y la identificación de la Cúspide."
+    },
+    {
+      "id": 28,
+      "pregunta": "En la premenopausia, la mujer puede experimentar una disminución de la fertilidad. ¿Cuáles son algunas causas fisiológicas de esta disminución, incluso si está ovulando?",
+      "opciones": [
+        "A) La prolactina elevada suprime la respuesta cervical.",
+        "B) La ovulación puede resultar en fases lúteas deficientes o cortas.",
+        "C) Falta o respuesta inadecuada del cérvix a las hormonas ováricas.",
+        "D) El cérvix puede estar bloqueado por moco G, a pesar de niveles hormonales normales para un ciclo fértil.",
+        "E) Niveles constantemente bajos de FSH."
+      ],
+      "respuestas_correctas": ["B", "C", "D"],
+      "explicacion": "La disminución de la fertilidad puede deberse a que la ovulación resulta en fases lúteas deficientes o cortas, o a una falta o respuesta inadecuada del cérvix a las hormonas ováricas. En este último caso, el cérvix está bloqueado y los espermatozoides son destruidos rápidamente, resultando en infertilidad a pesar de la ovulación."
+    },
+    {
+      "id": 29,
+      "pregunta": "Una pareja que no desea concebir está en la fase lútea (post-Cúspide). ¿Cómo se registra un día en que tuvieron relaciones sexuales, asumiendo que la fertilidad ya terminó en ese ciclo?",
+      "opciones": [
+        "A) Se utiliza el símbolo de día no disponible (O).",
+        "B) Se utiliza el símbolo apropiado para la descripción del día, más la R.",
+        "C) Se marca con la 'X' de la Cúspide.",
+        "D) Se utiliza un símbolo que indica que la fertilidad ya terminó (=).",
+        "E) Se utiliza el símbolo de infertilidad (|)."
+      ],
+      "respuestas_correctas": ["D"],
+      "explicacion": "Una vez reconocida la Cúspide y contados los 3 días, las relaciones sexuales están disponibles en cualquier momento. El día de la relación se registra con el símbolo de infertilidad de fase lútea (=), incluso si el fluido seminal hace sentir mojada a la mujer, indicando que la fertilidad terminó."
+    },
+    {
+      "id": 30,
+      "pregunta": "¿Qué impacto tiene el estrés transitorio sobre el ciclo ovulatorio de la mujer?",
+      "opciones": [
+        "A) Provoca un aumento repentino de la progesterona.",
+        "B) Puede interrumpir el mecanismo ovulatorio resultando en una fase lútea deficiente.",
+        "C) Puede provocar una respuesta cervical alterada.",
+        "D) Siempre resulta en ciclos anovulatorios.",
+        "E) Puede alargar el Patrón Básico Infértil (PBI) al retrasar la ovulación."
+      ],
+      "respuestas_correctas": ["B", "C", "E"],
+      "explicacion": "El estrés puede causar un retraso en la ovulación, lo cual alarga el PBI. También puede causar una respuesta cervical alterada o una interrupción del mecanismo ovulatorio resultando en una fase lútea deficiente."
+    },
+    {
+      "id": 31,
+      "pregunta": "El método de la Ovulación Billings® (MOB) se basa en el reconocimiento de la infertilidad y fertilidad día a día. ¿Cuáles son las ventajas únicas de este método que no dependen de la regularidad de los ciclos?",
+      "opciones": [
+        "A) La mujer puede identificar tanto la infertilidad como la fertilidad.",
+        "B) El reconocimiento de la infertilidad no depende de que ocurra la ovulación.",
+        "C) No requiere el uso de otras ayudas o dispositivos.",
+        "D) El MOB solo funciona en ciclos de duración promedio (28 días).",
+        "E) Se aplica la misma metodología en todas las circunstancias fisiológicas de la mujer."
+      ],
+      "respuestas_correctas": ["A", "B", "C", "E"],
+      "explicacion": "El MOB es único porque enseña a reconocer la infertilidad y fertilidad, y el reconocimiento de la infertilidad no depende de la ovulación. No requiere ayudas externas y sus reglas se aplican a todas las etapas reproductivas (universalidad)."
+    },
+    {
+      "id": 32,
+      "pregunta": "¿Cuáles son los requisitos esenciales que deben cumplirse para que la fertilidad humana sea posible?",
+      "opciones": [
+        "A) Endometrio saludable.",
+        "B) Trompas de Falopio permeables y saludables.",
+        "C) Ovulación con buenos niveles hormonales.",
+        "D) Cérvix saludable.",
+        "E) Un Patrón Básico Infértil bien definido."
+      ],
+      "respuestas_correctas": ["A", "B", "C", "D"],
+      "explicacion": "Los seis requisitos de la fertilidad humana incluyen: Ovulación con buenos niveles hormonales, esperma saludable, endometrio saludable, trompas de Falopio permeables, cérvix saludable y una relación armoniosa."
+    },
+    {
+      "id": 33,
+      "pregunta": "Durante la lactancia, el retorno de la fertilidad se anuncia por un cambio en la sensación vulvar y la aparición de moco o sangrado. ¿Qué debe hacer la pareja si observa estos cambios y desea evitar la concepción?",
+      "opciones": [
+        "A) Asumir que aún están en infertilidad si no han pasado 6 meses desde el parto.",
+        "B) Aplicar las instrucciones y reglas del Método de la Ovulación Billings® para manejar los signos de fertilidad.",
+        "C) Ignorar los signos hasta el destete completo del bebé.",
+        "D) Esperar dos ciclos menstruales regulares antes de reanudar la intimidad.",
+        "E) Iniciar inmediatamente la Regla de la Cúspide."
+      ],
+      "respuestas_correctas": ["B"],
+      "explicacion": "Si la fertilidad regresa antes de los seis meses, los cambios (moco o sangrado) son reconocidos y manejados mediante la aplicación de las instrucciones y reglas del MOB. Esto ofrece una ventaja sobre métodos que ignoran los signos de moco, como el MELA."
+    },
+    {
+      "id": 34,
+      "pregunta": "La elevación de la progesterona justo antes de la ovulación juega un papel fundamental en la identificación de la Cúspide. ¿Cómo ayuda esta hormona a la mujer a reconocer el final de la fase fértil?",
+      "opciones": [
+        "A) Cierra inmediatamente el canal cervical.",
+        "B) Activa el desarrollo del endometrio.",
+        "C) Extrae la humedad del flujo a través de las Bolsas de Shaw.",
+        "D) Causa el cambio definido a 'no más resbalosa' en la sensación vulvar.",
+        "E) Estimula la producción de moco P."
+      ],
+      "respuestas_correctas": ["C", "D"],
+      "explicacion": "El aumento de la progesterona activa las Bolsas de Shaw. Las Bolsas de Shaw extraen humedad del flujo, lo que permite a la mujer reconocer la ausencia de la sensación resbalosa, marcando el cambio definido después de la Cúspide."
+    },
+    {
+      "id": 35,
+      "pregunta": "¿Qué indica un acortamiento de la fase lútea a 10 días o menos en un ciclo ovulatorio?",
+      "opciones": [
+        "A) El inicio inminente de la menopausia.",
+        "B) Un ciclo infértil (no la mujer, sino el ciclo).",
+        "C) Que la mujer tiene un Patrón Básico Infértil seco.",
+        "D) Que se produjo una ovulación tardía.",
+        "E) Que el cérvix respondió adecuadamente a los estrógenos."
+      ],
+      "respuestas_correctas": ["B"],
+      "explicacion": "La fase lútea en un ciclo fértil es de 11 a 16 días. Un acortamiento de la fase lútea a 10 o menos días indica que el ciclo fue infértil. Esto es relevante al investigar la subfertilidad."
+    },
+    {
+      "id": 36,
+      "pregunta": "En el MOB, ¿por qué se aconseja que una pareja que está aprendiendo el método se abstenga de todo contacto genital durante las primeras dos semanas de registro?",
+      "opciones": [
+        "A) Para permitir que el cérvix se cierre completamente.",
+        "B) Para que la mujer pueda llevar una gráfica precisa sin confundir el flujo seminal con el moco cervical.",
+        "C) Para establecer un Patrón Básico Infértil (PBI) claro.",
+        "D) Porque las dos primeras semanas son siempre de infertilidad.",
+        "E) Para evitar la estimulación sexual que pueda desencadenar una ovulación temprana."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "La abstinencia de 2 a 4 semanas es necesaria para que la mujer aprenda a registrar su patrón y pueda identificar el PBI. El contacto sexual causa humedad que podría confundir la diferencia entre la humedad de la excitación sexual y la humedad del flujo cervical."
+    },
+    {
+      "id": 37,
+      "pregunta": "¿Qué fenómeno fisiológico explica el origen del flujo de un PBI de flujo sin cambios en un ciclo largo (mayor a 35 días) o con ovulación retrasada?",
+      "opciones": [
+        "A) Desprendimiento continuo del tapón de moco G.",
+        "B) Es una respuesta endometrial a los estrógenos elevados.",
+        "C) Crecimiento y descamación de las células que recubren las paredes vaginales, estimulado por estrógenos ligeramente elevados.",
+        "D) Es un flujo infeccioso que se ha vuelto crónico.",
+        "E) Actividad de los espermatozoides que han sobrevivido más tiempo de lo normal."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "Cuando la ovulación se retrasa, el PBI de flujo es de origen vaginal. Niveles de estrógenos ligeramente elevados estimulan el crecimiento y descamación de las células que recubren las paredes vaginales, causando este flujo sin cambios."
+    },
+    {
+      "id": 38,
+      "pregunta": "La fase premenopáusica se caracteriza por una variabilidad en los ciclos. ¿Qué tipos de ciclos puede experimentar una mujer durante este tiempo?",
+      "opciones": [
+        "A) Ciclos extremadamente cortos (menos de 15 días).",
+        "B) Ciclos cortos.",
+        "C) Ciclos largos.",
+        "D) Tiempos de infertilidad prolongada.",
+        "E) Ciclos fértiles normales intercalados."
+      ],
+      "respuestas_correctas": ["B", "C", "D", "E"],
+      "explicacion": "La premenopausia implica una irregularidad del ciclo con variaciones. Puede haber ciclos cortos o largos, tiempos de infertilidad prolongada y ciclos fértiles normales intercalados. Esto se describe como variantes del Continuum."
+    },
+    {
+      "id": 39,
+      "pregunta": "¿Qué debe hacer un instructor del MOB si una usuaria reporta sangrado sin explicación o un patrón inusual en su gráfica que no concuerda con las variantes normales del ciclo?",
+      "opciones": [
+        "A) Asumir que es estrés y recomendar técnicas de relajación.",
+        "B) Modificar las Reglas del MOB para adaptarse al patrón.",
+        "C) Referir a la mujer o pareja para que busquen un diagnóstico médico, manejo y tratamiento adecuados.",
+        "D) Indicar inmediatamente que la mujer padece el Síndrome de Ovario Poliquístico (SOP).",
+        "E) Pedir a la mujer que espere tres ciclos más para ver si el patrón se normaliza."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "No es el papel del instructor diagnosticar. Si la información no refleja patrones normales para su etapa de vida, se debe sugerir que busquen un diagnóstico médico. La gráfica sirve como excelente monitor de la salud reproductiva."
+    },
+    {
+      "id": 40,
+      "pregunta": "En un ciclo de duración promedio (menor a 35 días), ¿cuántos Patrones Básicos Infériles (PBI) puede experimentar una mujer?",
+      "opciones": [
+        "A) Uno.",
+        "B) Dos, si el PBI es combinado (seco y flujo).",
+        "C) Tres, si la ovulación se retrasa ligeramente.",
+        "D) Depende de la presencia de sangrado intermenstrual.",
+        "E) Múltiples PBI, intercalados con interrupciones."
+      ],
+      "respuestas_correctas": ["A"],
+      "explicacion": "En un ciclo de 35 días o menos, se puede identificar un solo PBI. En ciclos más largos o con ovulación retrasada, puede haber PBI combinados o múltiples interrupciones."
+    },
+    {
+      "id": 41,
+      "pregunta": "Para la pareja que desea lograr el embarazo, ¿cuál es el propósito de posponer las relaciones sexuales hasta la sensación resbalosa, en lugar de tenerlas diariamente desde el inicio de la fase fértil?",
+      "opciones": [
+        "A) Reducir la ansiedad y el estrés, ya que las relaciones infértiles son más relajadas.",
+        "B) Fomentar la renovación y el desarrollo saludable de espermatozoides.",
+        "C) Asegurar que el recuento de espermatozoides sea óptimo para los días de máxima fertilidad (Cúspide).",
+        "D) Permite a la mujer identificar el inicio real de la sensación resbalosa, que es la máxima fertilidad.",
+        "E) Evitar que el fluido seminal confunda el registro del PBI."
+      ],
+      "respuestas_correctas": ["C", "D"],
+      "explicacion": "Posponer las relaciones hasta la sensación resbalosa permite a la mujer identificar el inicio de la máxima fertilidad. Este corto tiempo de espera asegura que la producción de espermatozoides esté en un nivel óptimo (mejor conteo) para el momento crucial de la ovulación."
+    },
+    {
+      "id": 42,
+      "pregunta": "El Método de la Ovulación Billings® fomenta la mejora de la relación marital. ¿Qué aspectos de la relación son directamente beneficiados?",
+      "opciones": [
+        "A) La responsabilidad sobre la regulación de la fertilidad es compartida.",
+        "B) La pareja puede tomar decisiones juntas independientemente de drogas o dispositivos.",
+        "C) Se mejora la comunicación y el diálogo conyugal sobre la fertilidad.",
+        "D) Se elimina completamente la necesidad de abstinencia prolongada.",
+        "E) Se asegura el espaciamiento de los nacimientos hasta los 6 meses postparto."
+      ],
+      "respuestas_correctas": ["A", "B", "C"],
+      "explicacion": "El MOB es cooperativo e involucra compartir la responsabilidad. Mejora la relación marital porque la pareja toma decisiones conjunta e independientemente. También fomenta el diálogo y la comunicación sobre la fertilidad."
+    },
+    {
+      "id": 43,
+      "pregunta": "La Regla 2 de los Primeros Días (RPD) permite tener relaciones sexuales en el PBI, pero solo en noches alternas (una noche sí, una noche no). ¿Cuál es la razón científica de esta limitación?",
+      "opciones": [
+        "A) La abstinencia intermitente promueve la relajación.",
+        "B) Para garantizar la máxima vitalidad espermática si la fertilidad regresa.",
+        "C) Para permitir que el fluido seminal (que confunde el patrón) sea destruido o desaparezca en la vagina.",
+        "D) Para que la mujer, durante el día siguiente, pueda observar cualquier cambio en el PBI sin la interferencia del fluido seminal.",
+        "E) Para prevenir la sobreestimulación ovárica."
+      ],
+      "respuestas_correctas": ["C", "D"],
+      "explicacion": "Tener relaciones solo en la noche permite observar cualquier cambio en el PBI durante el día siguiente. Al tener relaciones en noches alternas, se da tiempo a que los espermatozoides sean destruidos y el fluido seminal desaparezca, evitando confusiones en el registro de un posible inicio de fertilidad."
+    },
+    {
+      "id": 44,
+      "pregunta": "El sangrado que resulta de la disminución del estímulo hormonal de la progesterona del cuerpo lúteo, en ausencia de concepción, se define como:",
+      "opciones": [
+        "A) Sangrado de Implantación.",
+        "B) Sangrado de Retiro (breakthrough bleeding).",
+        "C) Menstruación.",
+        "D) Goteo (Spotting).",
+        "E) Sangrado Intermenstrual."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "La Menstruación (o 'regla') es un episodio de sangrado del útero que se produce por el descenso de los niveles de estrógenos y progesterona aproximadamente 7 días después de la ovulación. La menstruación debe estar precedida por una ovulación."
+    },
+    {
+      "id": 45,
+      "pregunta": "En un ciclo largo donde hay ovulación retrasada (ej. post-anticoncepción hormonal), la gráfica puede revelar variantes del Continuum. ¿Cuáles son algunas de estas variantes que indican una disfunción ovárica o una falla en el proceso?",
+      "opciones": [
+        "A) Folículo Luteinizado sin Ruptura (LUF).",
+        "B) Ovulación con Fase Lútea Deficiente o Corta.",
+        "C) Actividad folicular sin liberación de LH (la FSH falla).",
+        "D) Retorno de un PBI de sequedad que se mantiene por más de 15 días.",
+        "E) Una sola Cúspide clara en el ciclo."
+      ],
+      "respuestas_correctas": ["A", "B", "C"],
+      "explicacion": "Las variantes del Continuum incluyen LUF, ovulación con fase lútea corta o deficiente, y actividad folicular sin liberación de LH. Un PBI de sequedad que dura 15 días es una indicación de infertilidad prolongada, no una disfunción del continuum en sí."
+    },
+    {
+      "id": 46,
+      "pregunta": "¿Qué indica el sangrado que ocurre al final de un ciclo, causado por una caída de los estrógenos, sin haber estado precedido por una Cúspide o una fase lútea completa?",
+      "opciones": [
+        "A) Sangrado de implantación.",
+        "B) Menstruación (verdadera regla).",
+        "C) Sangrado de Retiro o de rompimiento (breakthrough).",
+        "D) Un ciclo infértil que se debe al descenso de progesterona.",
+        "E) Menopausia inminente."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "Un sangrado no precedido por una ovulación o fase lútea definida se considera Sangrado de Retiro (breakthrough). Esto se debe a la baja (retiro) de estrógenos, lo que hace que el endometrio se desprenda por falta de soporte hormonal."
+    },
+    {
+      "id": 47,
+      "pregunta": "Según los estudios del Profesor James Brown, ¿qué relación existe entre la Progesterona y la Cúspide?",
+      "opciones": [
+        "A) No ovulación, no aumento de progesterona, no se identifica una Cúspide.",
+        "B) La progesterona alcanza su pico máximo el Día Cúspide.",
+        "C) La progesterona comienza a subir justo antes de la ovulación, lo cual afecta el cérvix y permite identificar la Cúspide.",
+        "D) La progesterona alta es necesaria para que el moco L y S se desarrollen.",
+        "E) La progesterona solo aumenta si la fase lútea es mayor a 11 días."
+      ],
+      "respuestas_correctas": ["A", "C"],
+      "explicacion": "El trabajo de Brown mostró que si no hay ovulación, no hay aumento de progesterona y, por lo tanto, no se identifica una Cúspide. La progesterona comienza a subir justo antes de la ovulación, lo que cambia la sensación en la vulva (activando Bolsas de Shaw)."
+    },
+    {
+      "id": 48,
+      "pregunta": "Una mujer que desea concebir tiene relaciones sexuales sin protección durante el PBI seco, pero justo el día en que la ovulación ocurrió. ¿Es posible que quede embarazada?",
+      "opciones": [
+        "A) Sí, si el óvulo sobrevivió 24 horas y los espermatozoides vivieron 5 días.",
+        "B) Sí, ya que la ovulación es el requisito principal de la fertilidad.",
+        "C) No, a menos que haya habido una respuesta cervical al estrógeno elevado y un buen patrón de moco.",
+        "D) Sí, porque el cérvix se abrió automáticamente el día de la ovulación.",
+        "E) No, porque el ambiente vaginal es hostil para los espermatozoides en el PBI."
+      ],
+      "respuestas_correctas": ["C", "E"],
+      "explicacion": "La concepción solo es posible cuando el moco cervical está presente. Si las relaciones ocurren en el PBI (seco) y hay ovulación, no hay respuesta cervical adecuada al estrógeno, los espermatozoides son destruidos rápidamente en el ambiente hostil, y no pueden ingresar al tracto reproductivo para fertilizar el óvulo."
+    },
+    {
+      "id": 49,
+      "pregunta": "¿Qué se le pide a la mujer que registre diariamente, además de sus descripciones de sensación y apariencia, al final del día?",
+      "opciones": [
+        "A) El número de veces que fue al baño.",
+        "B) El uso de los símbolos internacionales o las estampillas del MOB.",
+        "C) La hora en que se acostó a dormir.",
+        "D) La presencia de sangrado o goteo.",
+        "E) La temperatura corporal basal."
+      ],
+      "respuestas_correctas": ["B", "D"],
+      "explicacion": "Se le pide a la mujer que lleve un registro diario simple con sus observaciones, utilizando los símbolos internacionales o estampillas del MOB, y que registre la sensación y lo que ve, incluyendo sangrado o goteo."
+    },
+    {
+      "id": 50,
+      "pregunta": "El Dr. J. J. Billings y el Padre Catarinich, en las investigaciones iniciales, descubrieron que había una relación crítica para la fertilidad. ¿Cuál fue el hallazgo principal?",
+      "opciones": [
+        "A) El registro de la TCB era el factor más importante.",
+        "B) El registro de una sensación resbalosa era crítico y se relacionaba con el momento de la ovulación.",
+        "C) La ovulación ocurría siempre 14 días antes de la menstruación.",
+        "D) El momento de la menstruación era el evento significativo en el ciclo.",
+        "E) La efectividad del método dependía de la abstinencia total."
+      ],
+      "respuestas_correctas": ["B"],
+      "explicacion": "Los hallazgos de la investigación clínica inicial mostraron una relación definitiva entre el registro del moco de la mujer y su fertilidad. Era evidente que el registro de una sensación resbalosa era crítico y se relacionaba con el momento de la ovulación, siendo este el evento significativo."
+    },
+	{
+      "id": 51,
+      "pregunta": "¿Cuál es la razón principal para que la Regla 2 de los Primeros Días (RPD) exija que las relaciones sexuales en el Patrón Básico Infértil (PBI) sean en noches alternas (una noche sí, una noche no)?",
+      "opciones": [
+        "A) Para asegurar la máxima vitalidad del esperma.",
+        "B) Para permitir que el cuerpo lúteo descanse.",
+        "C) Para dar tiempo a que los estrógenos bajen después de la relación.",
+        "D) Para que el fluido seminal se disipe, evitando que oculte el inicio del moco fértil al día siguiente.",
+        "E) Para que la mujer pueda observar cualquier cambio en el PBI el día posterior sin interferencia de fluido seminal."
+      ],
+      "respuestas_correctas": ["D", "E"],
+      "explicacion": "El fluido seminal puede confundir las observaciones de la mujer, enmascarando el inicio de un patrón fértil. Al tener relaciones en noches alternas, se garantiza que el día siguiente esté libre de fluido seminal, permitiendo confirmar que el PBI aún persiste y no ha iniciado un cambio [1, 2]."
+    },
+    {
+      "id": 52,
+      "pregunta": "¿Cuál es el origen del flujo que constituye un Patrón Básico Infértil (PBI) de flujo sin cambios en un ciclo de hasta 35 días?",
+      "opciones": [
+        "A) Proviene exclusivamente de la descamación de las paredes vaginales.",
+        "B) Es el resultado directo de altos niveles de Progesterona.",
+        "C) Es el desprendimiento de la parte baja del tapón de moco G, estimulado por un ligero nivel de estrógenos.",
+        "D) Es un flujo infeccioso crónico.",
+        "E) Se genera por el Moco P licuando el moco S."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "En ciclos de hasta 35 días, el flujo del PBI proviene del desprendimiento de la parte baja del tapón de moco G. Esto es causado por una ligera estimulación de estrógenos, que no es suficiente para que el moco progrese a un patrón fértil [3-5]."
+    },
+    {
+      "id": 53,
+      "pregunta": "Identifique los tres criterios esenciales que deben cumplirse para reconocer la Cúspide de la fertilidad en retrospectiva.",
+      "opciones": [
+        "A) Aparición de dolor ovulatorio (Mittelschmerz).",
+        "B) Un patrón cambiante en desarrollo de duración variable que precede a la sensación resbalosa.",
+        "C) La elevación de la Temperatura Corporal Basal (TCB).",
+        "D) Es el último día de sensación resbalosa experimentado en la vulva.",
+        "E) Debe ser seguido por un cambio definido a una sensación 'no más resbalosa'."
+      ],
+      "respuestas_correctas": ["B", "D", "E"],
+      "explicacion": "Los tres criterios para la Cúspide son: el patrón cambiante en desarrollo (días anteriores), el último día de sensación resbalosa, y el cambio abrupto/definido al día siguiente a una sensación de 'no más resbalosa' (seca o pegajosa) [6-9]."
+    },
+    {
+      "id": 54,
+      "pregunta": "Durante la lactancia, si la usuaria identifica un Patrón Básico Infértil (PBI) de flujo o combinado, ¿cuánto tiempo de registro con abstinencia se requiere para establecer este patrón y empezar a aplicar las reglas (RPD)?",
+      "opciones": [
+        "A) Un solo ciclo (hasta la menstruación).",
+        "B) Exactamente tres ciclos consecutivos.",
+        "C) Mínimo dos semanas (14-15 días) de registro sin contacto genital y sin sangrado.",
+        "D) El tiempo que dure el amamantamiento exclusivo.",
+        "E) El PBI no puede identificarse en la lactancia."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "En ciclos donde la ovulación se retrasa (como en la lactancia), dos semanas (15 días) de registro sin contacto genital ni sangrado son suficientes para establecer un PBI, ya sea seco, de flujo o combinado [3, 10, 11]."
+    },
+    {
+      "id": 55,
+      "pregunta": "El Moco G (Moco cervical tipo G) tiene dos variantes: G- (antes de la ovulación) y G+ (después de la ovulación). ¿Cuáles son sus funciones principales?",
+      "opciones": [
+        "A) Ocluir el cérvix, impidiendo la entrada de espermatozoides.",
+        "B) Proteger el tracto reproductivo de infecciones.",
+        "C) Filtrar espermatozoides de baja calidad.",
+        "D) Crear canales para el transporte rápido de espermatozoides.",
+        "E) Causar la sensación resbalosa en la vulva."
+      ],
+      "respuestas_correctas": ["A", "B"],
+      "explicacion": "El Moco G (G- o G+) es el moco que se encuentra en el canal cervical la mayor parte del tiempo, excepto en la fase fértil. Su función es formar un tapón para sellar el cérvix, impidiendo la entrada de espermatozoides y protegiendo contra infecciones [12]."
+    },
+    {
+      "id": 56,
+      "pregunta": "¿Cuál es la duración considerada normal para la fase lútea, si no ha ocurrido un embarazo, y si esta duración puede variar en ciclos largos o cortos?",
+      "opciones": [
+        "A) Siempre es de 14 días.",
+        "B) Dura entre 18 a 21 días.",
+        "C) Dura entre 11 y 16 días.",
+        "D) La duración es variable, dependiendo de la duración de la fase preovulatoria.",
+        "E) Es la fase más estable del ciclo y su duración no cambia significativamente por la duración del ciclo."
+      ],
+      "respuestas_correctas": ["C", "E"],
+      "explicacion": "La fase lútea (desde la Cúspide hasta el inicio de la menstruación) tiene una duración estable de 11 a 16 días. Si es más corta (10 días o menos), indica un ciclo infértil [7, 13, 14]."
+    },
+    {
+      "id": 57,
+      "pregunta": "¿Cuáles de las siguientes condiciones en la gráfica o historial de una usuaria indicarían la necesidad de derivación o referencia para una investigación médica adicional?",
+      "opciones": [
+        "A) Fase lútea corta (10 días o menos) de manera persistente.",
+        "B) Sangrado uterino anormal o sin explicación.",
+        "C) Ausencia de sangrado (amenorrea) en un ciclo donde no se identificó Cúspide.",
+        "D) Patrones anormales de moco que sugieran una enfermedad (ej. resbalosidad prolongada).",
+        "E) Presentar coágulos de sangre mayores a 2 cm durante la menstruación."
+      ],
+      "respuestas_correctas": ["A", "B", "D", "E"],
+      "explicacion": "Una fase lútea corta, sangrados sin explicación, patrones anormales de moco (que pueden indicar patología) y coágulos grandes son indicadores que necesitan investigación médica. La gráfica del MOB es una herramienta de monitoreo de la salud reproductiva [15-17]."
+    },
+    {
+      "id": 58,
+      "pregunta": "Una pareja que desea posponer el don del hijo ha identificado el Día Cúspide. ¿Cómo deben aplicar la Regla de la Cúspide a partir de ese momento?",
+      "opciones": [
+        "A) Abstinencia total desde el Día Cúspide hasta la menstruación.",
+        "B) Evitar las relaciones sexuales durante los tres días siguientes al Día Cúspide.",
+        "C) Las relaciones están disponibles desde la mañana del cuarto día después de la Cúspide, y hasta el final del ciclo.",
+        "D) Las relaciones se permiten a libre demanda durante la fase lútea, utilizando noches alternas.",
+        "E) Se debe confirmar la elevación de la temperatura corporal basal durante los 3 días post-Cúspide."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "La regla de la Cúspide implica abstenerse los 3 días posteriores a la Cúspide para asegurar que la ovulación y la vida del óvulo hayan terminado. Las relaciones están disponibles desde la mañana del cuarto día post-Cúspide, a libre demanda [18-21]."
+    },
+    {
+      "id": 59,
+      "pregunta": "Para la pareja que desea lograr el embarazo, ¿cuál es el beneficio de esperar sin tener relaciones sexuales al comienzo de la fase fértil (tras el PBI) hasta que aparezca la sensación resbalosa?",
+      "opciones": [
+        "A) Permite confirmar el PBI por tres ciclos, aumentando la confianza.",
+        "B) La espera optimiza la producción de espermatozoides para asegurar un conteo óptimo.",
+        "C) La mujer identifica el inicio de la sensación resbalosa, que revela el tiempo de máxima fertilidad.",
+        "D) Se reduce el riesgo de infecciones durante la fase fértil.",
+        "E) Para evitar que el fluido seminal oculte el moco fértil."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "Esperar mejora la fertilidad porque la pareja concentra la actividad sexual en los días de mayor fertilidad (sensación resbalosa), y este corto tiempo de espera optimiza la producción de espermatozoides (conteo óptimo) [15, 22, 23]."
+    },
+    {
+      "id": 60,
+      "pregunta": "Mencione los cuatro tipos de sangrados normales o fisiológicos que una mujer puede experimentar en su ciclo menstrual, según el MOB.",
+      "opciones": [
+        "A) Sangrado menstrual.",
+        "B) Sangrado de implante o implantación.",
+        "C) Sangrado por patología (fibromas o endometriosis).",
+        "D) Sangrado de retiro o rompimiento (breakthrough).",
+        "E) Sangrado por miomas."
+      ],
+      "respuestas_correctas": ["A", "B", "D"],
+      "explicacion": "Los cuatro sangrados normales que se pueden experimentar son: menstruación, sangrado de implantación, sangrado de retiro y sangrado de rompimiento [24]. La fuente indica que el sangrado por fibromas no es un sangrado normal del ciclo [25]."
+    },
+    {
+      "id": 61,
+      "pregunta": "¿Qué define un ciclo largo en el contexto del MOB y cuántos Patrones Básicos Infériles (PBI) pueden presentarse en estos ciclos?",
+      "opciones": [
+        "A) Un ciclo que tiene una fase lútea de más de 16 días.",
+        "B) Un ciclo que dura más de 35 días.",
+        "C) En estos ciclos, solo se puede identificar un PBI seco.",
+        "D) Se pueden experimentar dos o más PBI diferentes, incluyendo PBI combinados (seco y flujo).",
+        "E) El PBI debe registrarse por tres ciclos para establecerse."
+      ],
+      "respuestas_correctas": ["B", "D"],
+      "explicacion": "Un ciclo largo es aquel que dura más de 35 días [26]. En estos ciclos, puede haber fluctuaciones hormonales que permiten la identificación de más de un PBI, incluyendo patrones combinados de sequedad y flujo sin cambios [14, 27-29]."
+    },
+    {
+      "id": 62,
+      "pregunta": "Cuando una mujer en lactancia experimenta el retorno de la fertilidad (identificando la Cúspide y la menstruación), ¿qué debe hacer con respecto a su Patrón Básico Infértil (PBI) anterior?",
+      "opciones": [
+        "A) Asumir que el PBI será el mismo y empezar a aplicar las RPD inmediatamente.",
+        "B) Abstenerse de relaciones sexuales por un mes para evitar un embarazo no deseado.",
+        "C) Debe volver a registrar y reconocer su PBI, ya que este puede haber cambiado.",
+        "D) Debe esperar los tres ciclos para poder aplicar las reglas, si su PBI es de flujo.",
+        "E) Aplicar inmediatamente la Regla de la Cúspide, asumiendo que está en una fase lútea corta."
+      ],
+      "respuestas_correctas": ["C", "D"],
+      "explicacion": "Al retornar la fertilidad, el PBI anterior ya no es el mismo. La mujer debe volver a reconocer su patrón. Si es un PBI de flujo sin cambios, debe esperar tres ciclos para confirmar el patrón y luego aplicar las RPD [30-32]."
+    },
+    {
+      "id": 63,
+      "pregunta": "¿Cuáles son las cuatro hormonas principales que regulan la fertilidad y de dónde provienen?",
+      "opciones": [
+        "A) Prolactina (Hipófisis) y Progesterona (Ovario).",
+        "B) Hormona Folículo Estimulante (FSH, Hipófisis) y Hormona Luteinizante (LH, Hipófisis).",
+        "C) Estrógenos (Ovario) y Progesterona (Ovario).",
+        "D) Testosterona (Ovario) y Cortisol (Adrenales).",
+        "E) FSH, LH, Estrógenos y Progesterona."
+      ],
+      "respuestas_correctas": ["E"],
+      "explicacion": "Las cuatro hormonas que regulan la fertilidad son la Hormona Folículo Estimulante (FSH), la Hormona Luteinizante (LH), los Estrógenos y la Progesterona. Las dos primeras provienen de la Hipófisis y las dos últimas de los Ovarios [33]."
+    },
+    {
+      "id": 64,
+      "pregunta": "La sensación de resbalosidad o lubricación que experimenta la mujer en la vulva es un indicador clave de la fertilidad máxima. ¿Cuál tipo de moco cervical es el principal responsable de esta sensación?",
+      "opciones": [
+        "A) Moco G.",
+        "B) Moco L.",
+        "C) Moco P.",
+        "D) Moco S.",
+        "E) Moco cremoso."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "El Moco P (que significa pico) licúa el moco S y Moco L, dejando una sensación resbalosa, a menudo sin moco visible. El Moco P es esencial para el transporte de espermatozoides [12]."
+    },
+    {
+      "id": 65,
+      "pregunta": "El uso prolongado de anticonceptivos hormonales puede alterar el retorno de la fertilidad. ¿Qué consecuencias pueden observarse en el cérvix o la producción de moco en la fase post-píldora?",
+      "opciones": [
+        "A) Atrofia o daño de las criptas S y P (productoras de moco fértil).",
+        "B) Sequedad continua (ausencia de respuesta cervical) a pesar de la ovulación.",
+        "C) Fase lútea corta o deficiente.",
+        "D) Eliminación total del Moco G, haciendo el cérvix permeable siempre.",
+        "E) Producción de un moco anormalmente espeso y pegajoso que impide la entrada."
+      ],
+      "respuestas_correctas": ["A", "B"],
+      "explicacion": "La anticoncepción hormonal puede atrofiar o dañar las criptas productoras de moco S y P. Esto resulta en la ausencia de moco fértil o en sequedad continua, lo que dificulta la identificación de la Cúspide y del PBI [34, 35]."
+    },
+    {
+      "id": 66,
+      "pregunta": "La Regla 3 de los Primeros Días es 'Espere y vea'. ¿Cuál es el propósito de esperar tres días de regreso al PBI antes de reanudar las relaciones sexuales?",
+      "opciones": [
+        "A) Para asegurar que el óvulo, si se liberó, haya muerto.",
+        "B) Para permitir que los niveles de progesterona regresen al nivel de PBI.",
+        "C) Para permitir que los espermatozoides que pudieron ingresar sean eliminados.",
+        "D) Para asegurar que los estrógenos se hayan estabilizado en el nivel bajo del PBI.",
+        "E) Para confirmar que el sangrado intermedio no oculte un moco fértil."
+      ],
+      "respuestas_correctas": ["D"],
+      "explicacion": "La espera de tres días cuando el PBI retorna es crucial para asegurar que el nivel de estrógenos, que subió durante la interrupción, se haya estabilizado a un nivel bajo (basal) y por lo tanto, el ciclo sea infértil nuevamente [18, 36-38]."
+    },
+    {
+      "id": 67,
+      "pregunta": "¿Cuál es la forma correcta en que la mujer debe realizar y registrar sus observaciones diarias en el Método de la Ovulación Billings®?",
+      "opciones": [
+        "A) La observación debe hacerse internamente, tocando el cérvix.",
+        "B) La observación más importante es la sensación experimentada en la vulva al moverse.",
+        "C) Anotar lo que más se sintió o vio durante el día.",
+        "D) Anotar la sensación más fértil del día, incluso si solo se presenta una vez.",
+        "E) Registrar todas las noches la sensación y la apariencia de flujo."
+      ],
+      "respuestas_correctas": ["B", "D", "E"],
+      "explicacion": "La observación más importante es la sensación en la vulva [39]. Se debe registrar todas las noches [40] y se debe anotar la sensación más fértil del día, no la que más se presente [41]."
+    },
+    {
+      "id": 68,
+      "pregunta": "¿Qué indica una Fase Lútea Corta (FLC) y cuál es su implicación en el ciclo de la mujer?",
+      "opciones": [
+        "A) Una FLC implica que la menstruación ocurre 10 días o menos después de la Cúspide.",
+        "B) Implica que no hubo ovulación en ese ciclo.",
+        "C) El ciclo se considera infértil, aunque haya habido ovulación.",
+        "D) Es un patrón que siempre requiere derivación médica.",
+        "E) Es un signo de niveles altos de Progesterona."
+      ],
+      "respuestas_correctas": ["A", "C", "D"],
+      "explicacion": "Una FLC (10 días o menos) indica que, aunque hubo ovulación, el ciclo fue infértil porque la progesterona no se mantuvo lo suficiente. La persistencia de FLC requiere investigación médica [13, 22, 23]."
+    },
+    {
+      "id": 69,
+      "pregunta": "Durante la lactancia, la Prolactina está elevada. ¿Qué efecto tiene esta hormona sobre las hormonas ovulatorias?",
+      "opciones": [
+        "A) Estimula la producción de Estrógeno (E) y Progesterona (P).",
+        "B) Aumenta la secreción de FSH y LH.",
+        "C) Suprime la liberación de las hormonas ovulatorias (FSH y LH).",
+        "D) Mantiene los niveles de estrógeno bajos, prolongando la infertilidad.",
+        "E) Causa el Patrón Básico Infértil (PBI) al inhibir la respuesta cervical."
+      ],
+      "respuestas_correctas": ["C", "D"],
+      "explicacion": "La Prolactina, que asegura la producción de leche, suprime las hormonas ovulatorias (FSH y LH), lo que mantiene bajos los niveles de estrógeno y prolonga el tiempo de infertilidad [42-45]."
+    },
+    {
+      "id": 70,
+      "pregunta": "¿Qué requisito es indispensable para que un sangrado uterino sea clasificado como 'Menstruación' (Regla), y no como otro tipo de sangrado?",
+      "opciones": [
+        "A) Debe ser de color rojo brillante.",
+        "B) Debe tener una duración de 3 a 7 días.",
+        "C) Debe haber sido precedido por la identificación de una Cúspide.",
+        "D) Debe ser el resultado de la caída de los niveles de Progesterona y Estrógeno después de una ovulación.",
+        "E) Debe estar libre de coágulos."
+      ],
+      "respuestas_correctas": ["C", "D"],
+      "explicacion": "La menstruación es un sangrado que ocurre después de una ovulación definida (identificación de la Cúspide) y es causada por la caída de los niveles de progesterona y estrógeno. Un sangrado sin cúspide no es menstruación [10, 46]."
+    },
+    {
+      "id": 71,
+      "pregunta": "¿Cuál es el origen del flujo que constituye un Patrón Básico Infértil (PBI) de flujo sin cambios en un ciclo largo (mayor a 35 días) o con ovulación retrasada?",
+      "opciones": [
+        "A) El desprendimiento del tapón de moco G, estimulado por progesterona alta.",
+        "B) La fluidificación y desprendimiento de las células epiteliales de la pared vaginal.",
+        "C) Es una respuesta a niveles de estrógenos ligeramente elevados y constantes, estimulando la descamación vaginal.",
+        "D) Secreción de Moco P de las criptas superiores.",
+        "E) Sangrado de implantación."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "En ciclos largos, el PBI de flujo es de origen vaginal, causado por niveles de estrógenos ligeramente elevados y constantes. Estos estimulan el crecimiento y descamación de las células que recubren las paredes vaginales, generando el flujo sin cambios [3, 47]."
+    },
+    {
+      "id": 72,
+      "pregunta": "Según el MOB, la interpretación de la gráfica no debe ser un ejercicio de memorización rígida. ¿Cuáles son los tres principios fundamentales que guían la interpretación correcta del método?",
+      "opciones": [
+        "A) Lógica.",
+        "B) Sentido común.",
+        "C) Patrones.",
+        "D) Ritmo.",
+        "E) Temperatura Corporal Basal."
+      ],
+      "respuestas_correctas": ["A", "B", "C"],
+      "explicacion": "El método se basa en la lógica, el sentido común y el reconocimiento de patrones. Esto permite una interpretación precisa de los ciclos en todas las circunstancias de la vida [48]."
+    },
+    {
+      "id": 73,
+      "pregunta": "Para la pareja que desea lograr el embarazo, ¿cuáles de las siguientes son recomendaciones clave del MOB?",
+      "opciones": [
+        "A) Usar las Reglas de los Primeros Días (RPD) para reconocer el cambio hacia el patrón fértil.",
+        "B) Concentrar las relaciones sexuales en el Día Cúspide y los dos días siguientes (Día 1 y 2 post-Cúspide).",
+        "C) Esperar sin tener relaciones sexuales al comienzo de la fase fértil (tras el PBI) hasta la sensación resbalosa.",
+        "D) Tener relaciones sexuales diarias desde el final de la menstruación hasta la Cúspide.",
+        "E) Aplicar la Regla de la Cúspide evitando las relaciones los 3 días posteriores."
+      ],
+      "respuestas_correctas": ["A", "B", "C"],
+      "explicacion": "Se deben aplicar las RPD para identificar el inicio de la fertilidad. La pareja debe esperar la sensación resbalosa y concentrar las relaciones en esos días, incluyendo uno o dos días después de la Cúspide, para maximizar la concepción [22, 49]."
+    },
+    {
+      "id": 74,
+      "pregunta": "¿Cómo beneficia o protege el Método de la Ovulación Billings® la salud reproductiva femenina?",
+      "opciones": [
+        "A) Permite la detección temprana de enfermedades o trastornos hormonales.",
+        "B) La gráfica sirve como un monitor de la salud reproductiva.",
+        "C) Asegura ciclos menstruales regulares en todas las etapas de la vida.",
+        "D) Permite diagnosticar el Síndrome de Ovario Poliquístico (SOP).",
+        "E) Ofrece una alternativa a la anticoncepción hormonal, evitando sus efectos secundarios."
+      ],
+      "respuestas_correctas": ["A", "B", "E"],
+      "explicacion": "El MOB es un monitor de la salud reproductiva que permite identificar patrones anormales (como la respuesta cervical o la fase lútea corta) que requieren consulta médica. Además, al ser un método natural, evita los efectos de la anticoncepción hormonal [3, 50]."
+    },
+    {
+      "id": 75,
+      "pregunta": "¿Cuándo, en el ciclo de la mujer, puede ocurrir una ovulación múltiple (liberación de más de un óvulo, lo que podría resultar en mellizos)?",
+      "opciones": [
+        "A) Al inicio del Patrón Básico Infértil (PBI).",
+        "B) En días separados, como el Día 5 y el Día 20 del ciclo.",
+        "C) Solamente el Día Cúspide.",
+        "D) Dentro de las 24 horas siguientes a la primera ovulación.",
+        "E) Solamente si el hombre tiene alta calidad espermática."
+      ],
+      "respuestas_correctas": ["D"],
+      "explicacion": "Si ocurre una ovulación múltiple, la liberación del segundo óvulo debe ocurrir dentro de las 24 horas del primero, ya que el cérvix se cierra poco después de la primera ovulación. Los óvulos deben salir en la misma Cúspide [51, 52]."
+    },
+    {
+      "id": 76,
+      "pregunta": "¿Cuál es el símbolo utilizado en la gráfica del MOB para representar un 'Día No Disponible para Relaciones Sexuales'?",
+      "opciones": [
+        "A) La línea vertical (|).",
+        "B) El signo igual (=).",
+        "C) El círculo sin relleno (o).",
+        "D) El círculo con una 'O' mayúscula (O).",
+        "E) La 'R' minúscula."
+      ],
+      "respuestas_correctas": ["D"],
+      "explicacion": "El símbolo 'O' (Círculo con O) se utiliza cuando una pareja ha tenido relaciones en la fase preovulatoria (PBI) para indicar que al día siguiente la usuaria no sabe si lo que siente es semen o moco fértil, por lo que el día no está disponible para una nueva relación [53-56]."
+    },
+    {
+      "id": 77,
+      "pregunta": "Durante la menstruación, ¿cuándo se considera que la presencia de coágulos es anormal y requiere de consulta médica?",
+      "opciones": [
+        "A) Si son del tamaño de un guisante (arveja).",
+        "B) Si son mayores a 2 cm (aproximadamente el tamaño de una moneda).",
+        "C) Si son mayores a una tapa de gaseosa.",
+        "D) Si el sangrado es tan abundante que se necesitan más de cuatro toallas higiénicas grandes al día.",
+        "E) Si se presentan coágulos grandes sin ninguna explicación médica."
+      ],
+      "respuestas_correctas": ["C", "D", "E"],
+      "explicacion": "Los coágulos del tamaño de una moneda (2 cm) son normales. Si son más grandes que una tapa de gaseosa o el sangrado es hemorrágico (más de cuatro toallas grandes al día), o se presentan sin causa, es motivo de consulta [17, 57]."
+    },
+    {
+      "id": 78,
+      "pregunta": "En la aplicación de la Regla 1 de los Primeros Días, ¿cuáles son las razones para abstenerse durante los días de sangrado menstrual abundante?",
+      "opciones": [
+        "A) El sangrado menstrual puede ocultar la aparición de moco cervical fértil.",
+        "B) El contacto genital puede provocar infecciones debido a la apertura del cérvix.",
+        "C) Por razones de higiene.",
+        "D) La ovulación no puede ocurrir durante el sangrado.",
+        "E) Para garantizar que el esperma sea destruido."
+      ],
+      "respuestas_correctas": ["A", "B", "C"],
+      "explicacion": "La abstinencia es necesaria porque el sangrado puede ocultar el inicio de moco fértil (especialmente en ciclos cortos), además de ser por higiene y para prevenir infecciones [7, 18, 46]."
+    },
+    {
+      "id": 79,
+      "pregunta": "El sangrado que resulta de la caída de los niveles de estrógenos, sin haber estado precedido por una Cúspide o una fase lútea definida, se denomina:",
+      "opciones": [
+        "A) Menstruación.",
+        "B) Sangrado de Implantación.",
+        "C) Sangrado Intermenstrual.",
+        "D) Sangrado de Retiro o Rompimiento (breakthrough).",
+        "E) Sangrado por patología."
+      ],
+      "respuestas_correctas": ["D"],
+      "explicacion": "El sangrado de retiro o rompimiento se debe a la caída de estrógenos (breakthrough bleeding) y se produce en ciclos donde no ha ocurrido ovulación. No está precedido por una Cúspide [24]."
+    },
+    {
+      "id": 80,
+      "pregunta": "Respecto a la instrucción del MOB, ¿cuál es el rol del instructor en relación con la precisión de la gráfica de la usuaria?",
+      "opciones": [
+        "A) Exigir información precisa de la usuaria para poder brindar una enseñanza adecuada.",
+        "B) Juzgar a la usuaria si no está graficando diariamente.",
+        "C) Corregir errores en la gráfica para que la usuaria logre un registro preciso.",
+        "D) Mantener la exigencia como parte del amor y la corrección en la enseñanza.",
+        "E) Asumir la responsabilidad de que la usuaria quede en embarazo si no cumplió las reglas."
+      ],
+      "respuestas_correctas": ["A", "C", "D"],
+      "explicacion": "El instructor debe exigir y corregir para asegurar la precisión del registro, ya que la precisión es vital para la efectividad del método. La exigencia se ejerce con amor [58-60]."
+    },
+    {
+      "id": 81,
+      "pregunta": "¿Cuántos Patrones Básicos Infériles (PBI) puede experimentar una mujer en un ciclo de duración promedio (hasta 35 días)?",
+      "opciones": [
+        "A) Dos PBI, seco y de flujo.",
+        "B) Uno, ya sea seco o de flujo.",
+        "C) Tantos como interrupciones tenga.",
+        "D) Ninguno, si la ovulación es temprana.",
+        "E) Tres ciclos para confirmar un PBI de flujo."
+      ],
+      "respuestas_correctas": ["B"],
+      "explicacion": "En ciclos de hasta 35 días (ciclo promedio), solo se puede identificar un PBI. La identificación de más de un PBI en un ciclo corto sugiere un error en la graficación o una variación inusual [14, 27, 28, 32]."
+    },
+    {
+      "id": 82,
+      "pregunta": "¿Qué indica un ciclo largo que se presenta en una mujer que NO está en lactancia, premenopausia, o pospíldora y que no sufre de una patología conocida?",
+      "opciones": [
+        "A) Es una variación normal del Continuum Ovárico y no requiere consulta.",
+        "B) Indica la necesidad de investigar si existen problemas de salud o desórdenes hormonales.",
+        "C) Es normal, ya que todos los ciclos pueden variar.",
+        "D) Solo es anormal si la duración supera los 90 días.",
+        "E) Podría ser causado por estrés, lo cual requiere seguimiento, no consulta médica inmediata."
+      ],
+      "respuestas_correctas": ["B"],
+      "explicacion": "Los ciclos largos son normales solo en contextos específicos (lactancia, premenopausia, pospíldora, menarquia, estrés). Si no se presenta en ninguno de estos contextos, o si la usuaria no sufre de ninguna patología, se recomienda consultar al médico [61]."
+    },
+    {
+      "id": 83,
+      "pregunta": "Para la Regla de la Cúspide, ¿qué evento, si ocurre después del Día Cúspide, obliga a la pareja a volver a empezar el conteo y anular la Cúspide anterior?",
+      "opciones": [
+        "A) La aparición de un sangrado de goteo.",
+        "B) La aparición de humedad o sensación mojada.",
+        "C) La aparición de sensación resbalosa o lubricante.",
+        "D) La aparición de flujo pegajoso (no resbaloso).",
+        "E) La aparición de un sangrado menstrual."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "La Cúspide se define como el ÚLTIMO día de sensación resbalosa. Si esta sensación retorna después de que se ha intentado marcar, se anula la Cúspide anterior y la mujer debe seguir observando y graficando para identificar la Cúspide real [62, 63]."
+    },
+    {
+      "id": 84,
+      "pregunta": "¿Cuál es la observación más importante que debe realizar la mujer para llevar su registro diario en el MOB y por qué?",
+      "opciones": [
+        "A) La apariencia visual del moco cervical, porque es medible.",
+        "B) La medición de la Temperatura Corporal Basal (TCB).",
+        "C) La sensación experimentada en la vulva al moverse.",
+        "D) Porque la sensación puede ser percibida por la mujer durante todo el día, a diferencia de lo visual.",
+        "E) El registro del sangrado menstrual."
+      ],
+      "respuestas_correctas": ["C", "D"],
+      "explicacion": "La sensación en la vulva es la observación más importante porque la mujer puede estar consciente de ella mientras realiza sus actividades diarias, lo que la hace la observación más continua y fiable [39, 64, 65]."
+    },
+    {
+      "id": 85,
+      "pregunta": "¿Qué rol cumple el moco cervical tipo L (Moco L) durante la fase fértil?",
+      "opciones": [
+        "A) Forma el tapón denso del cérvix.",
+        "B) Es el moco principal que transporta a los espermatozoides.",
+        "C) Bloquea temporalmente a los espermatozoides en las criptas S para su maduración.",
+        "D) Atrae espermatozoides de baja calidad, eliminándolos.",
+        "E) Se secreta a lo largo de todo el cérvix para darle estructura al moco S y P."
+      ],
+      "respuestas_correctas": ["C", "D", "E"],
+      "explicacion": "El Moco L está presente en todo el cérvix, sostiene al Moco S y Moco P. Su rol es bloquear el paso de los espermatozoides en las criptas S y eliminar los espermatozoides de baja calidad [12]."
+    },
+    {
+      "id": 86,
+      "pregunta": "¿Qué sucede con el cérvix durante el Patrón Básico Infértil (PBI) de sequedad, y qué tipo de moco lo sella?",
+      "opciones": [
+        "A) El cérvix está totalmente abierto y permeable.",
+        "B) El cérvix está sellado por el Moco G menos (G-).",
+        "C) El ambiente es hostil para los espermatozoides, destruyéndolos rápidamente.",
+        "D) El cérvix se dilata en preparación para la ovulación.",
+        "E) El moco G- permite el paso de espermatozoides de muy alta calidad."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "Durante el PBI, el cérvix está ocluido y sellado por el Moco G-. Este moco crea un ambiente hostil donde los espermatozoides son destruidos rápidamente [52, 66]."
+    },
+    {
+      "id": 87,
+      "pregunta": "¿En qué circunstancias fisiológicas se considera que un ciclo largo o una ovulación retrasada son variaciones normales del Continuum Ovárico?",
+      "opciones": [
+        "A) Lactancia o destete.",
+        "B) Menarquia (inicio de la pubertad).",
+        "C) Estrés emocional o físico transitorio.",
+        "D) Premenopausia.",
+        "E) Uso de tampones o copa menstrual."
+      ],
+      "respuestas_correctas": ["A", "B", "C", "D"],
+      "explicacion": "El MOB reconoce que la ovulación puede retrasarse o ser irregular durante etapas como la menarquia, la lactancia, la premenopausia o por estrés. Esto es considerado una respuesta normal del organismo (Variantes del Continuum) [61, 67, 68]."
+    },
+    {
+      "id": 88,
+      "pregunta": "Después de identificar el Día Cúspide y completar el conteo de los 3 días de espera, ¿cuál es el símbolo que se utiliza para registrar los días posteriores de infertilidad de Fase Lútea?",
+      "opciones": [
+        "A) Círculo relleno (•).",
+        "B) El signo igual (=).",
+        "C) El círculo vacío (o).",
+        "D) La línea vertical (|).",
+        "E) La letra 'I' (Infertilidad)."
+      ],
+      "respuestas_correctas": ["B"],
+      "explicacion": "El símbolo 'Igual' (=) o el color verde/amarillo se usa para registrar la infertilidad de la fase lútea (post-Cúspide), ya que la fertilidad ha terminado. El 'Igual' también se usa para el PBI de flujo una vez establecido [69-71]."
+    },
+    {
+      "id": 89,
+      "pregunta": "Si la mujer anota una sensación 'pegajosa' que duró la mayor parte del día, pero solo por un momento sintió 'resbalosa', ¿qué debe registrar en la gráfica al final del día y por qué?",
+      "opciones": [
+        "A) Debe registrar 'pegajosa', ya que fue la sensación más constante.",
+        "B) Debe registrar 'resbalosa', ya que se anota la sensación más fértil del día.",
+        "C) Debe registrar ambas sensaciones para no perder información.",
+        "D) Debe registrar 'resbalosa', ya que es indicativo de la presencia de Moco P.",
+        "E) Debe registrar 'pegajosa' si está usando la Regla 2 RPD."
+      ],
+      "respuestas_correctas": ["B", "D"],
+      "explicacion": "La instrucción es registrar la sensación más fértil del día, aunque solo se presente una vez. La sensación resbalosa es la más fértil e indica la presencia de Moco P. Anotar 'pegajosa' sería un error [40, 41, 72]."
+    },
+    {
+      "id": 90,
+      "pregunta": "Una mujer experimentada en el MOB utiliza un símbolo o color que indica 'infertilidad' (ej. igual, =) durante la fase lútea. ¿Cuál es el significado científico de esta fase?",
+      "opciones": [
+        "A) La Progesterona está alta, activando las Bolsas de Shaw.",
+        "B) El óvulo, si se liberó, ya ha muerto.",
+        "C) El cérvix se ha cerrado totalmente con el Moco G+.",
+        "D) El ambiente cervical ya es hostil para el esperma.",
+        "E) El Estrógeno está subiendo lentamente."
+      ],
+      "respuestas_correctas": ["A", "B", "C", "D"],
+      "explicacion": "La fase lútea es infértil porque el óvulo tiene una vida máxima de 24 horas y el cérvix se cierra con el Moco G+ debido al ascenso de la Progesterona, creando un ambiente hostil para el esperma [52, 64, 71]."
+    },
+    {
+      "id": 91,
+      "pregunta": "¿Cuál es la frecuencia recomendada para las citas de seguimiento con las usuarias, y por qué no se debe citar con más frecuencia (ej. cada 3 días)?",
+      "opciones": [
+        "A) Se recomienda una cita diaria durante la primera semana.",
+        "B) La frecuencia recomendada es cada 15 días.",
+        "C) Citar con demasiada frecuencia impide que la mujer desarrolle autonomía.",
+        "D) Se debe citar cada 3 días si la usuaria tiene una gráfica desafiante.",
+        "E) Citar con mucha frecuencia genera presión innecesaria sobre la pareja."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "Las citas de seguimiento se realizan cada 15 días [60, 73]. Citar más seguido (ej. cada 3 días) puede impedir que la usuaria se vuelva autónoma en su registro y se apoye demasiado en el instructor [60]."
+    },
+    {
+      "id": 92,
+      "pregunta": "¿Cómo puede el estrés transitorio (viajes, mudanzas, crisis) influir en la gráfica del ciclo de la mujer?",
+      "opciones": [
+        "A) Puede provocar la liberación de LH de manera abrupta, acelerando la ovulación.",
+        "B) El estrés puede retrasar la ovulación, lo cual alarga el Patrón Básico Infértil (PBI).",
+        "C) Puede provocar un desequilibrio hormonal que afecta el ciclo.",
+        "D) Causa la liberación de cortisol, el cual suprime la liberación de FSH y LH.",
+        "E) Puede acortar la fase lútea, haciéndola infértil."
+      ],
+      "respuestas_correctas": ["B", "C", "D"],
+      "explicacion": "El estrés es una variante del Continuum Ovárico. Puede causar desequilibrios hormonales (el cortisol suprime LH y FSH), resultando en un retraso en la ovulación y un alargamiento del PBI [74, 75]."
+    },
+    {
+      "id": 93,
+      "pregunta": "Una mujer que dejó la anticoncepción hormonal hace 4 meses no ha podido establecer un PBI de sequedad. ¿Cuánto tiempo se recomienda esperar antes de referirla al médico, asumiendo que no tiene otros síntomas anormales?",
+      "opciones": [
+        "A) Seis meses (para evaluar la subfertilidad).",
+        "B) Cuatro semanas (para establecer el PBI).",
+        "C) Un año de registro continuo.",
+        "D) Solo dos semanas (14 días).",
+        "E) No requiere espera, ya que debe consultar inmediatamente."
+      ],
+      "respuestas_correctas": ["B"],
+      "explicacion": "Una mujer que dejó la píldora necesita tiempo para que sus criptas cervicales se recuperen. El instructor no debe ponerla a esperar más de 4 semanas (un mes) para establecer el PBI. Si en 4 semanas no hay un patrón claro, se considera referir, aunque la fuente sugiere una espera de 4 semanas [35]."
+    },
+    {
+      "id": 94,
+      "pregunta": "Cuando una jovencita experimenta su menarquia (primer sangrado), ¿qué se espera del ciclo y de la ovulación en esa etapa?",
+      "opciones": [
+        "A) La mayoría de los ciclos iniciales son ovulatorios y regulares.",
+        "B) El sangrado inicial no indica que se haya producido una ovulación.",
+        "C) Se espera que los ciclos se alarguen o sean irregulares por la inmadurez del sistema.",
+        "D) Se espera un tiempo de infertilidad prolongada.",
+        "E) El primer sangrado es una menstruación verdadera."
+      ],
+      "respuestas_correctas": ["B", "C", "D"],
+      "explicacion": "La menarquia es una variante del Continuum. Los primeros sangrados no necesariamente indican ovulación. Se espera que los ciclos sean irregulares y puedan ser largos (ovulación retrasada) mientras el sistema se regula [3, 76, 77]."
+    },
+    {
+      "id": 95,
+      "pregunta": "¿Es posible que una mujer experimente sensación de sequedad en la vulva, pero al ir al baño encuentre una pequeña cantidad de moco en el panty?",
+      "opciones": [
+        "A) No, ya que si hay moco, la sensación siempre debe ser húmeda.",
+        "B) Sí, esto puede pasar si el moco se secó rápidamente al contacto con el aire.",
+        "C) Sí, y en este caso debe registrar el moco (apariencia) y no la sensación de sequedad.",
+        "D) Esto no se debe registrar si la mujer se sintió seca todo el día.",
+        "E) Si esto ocurre, es porque la mujer no está haciendo bien las observaciones."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "Sí puede pasar que el moco se seque rápidamente, impidiendo la sensación. En ese caso, la usuaria debe registrar la apariencia del moco. Si la mujer se sintió seca, pero vio algo, no puede poner 'seca' total [72, 78]."
+    },
+    {
+      "id": 96,
+      "pregunta": "Después de la Cúspide, la Progesterona activa las Bolsas de Shaw para secar el moco. ¿Qué puede impedir que este proceso ocurra, manteniendo la sensación de humedad o resbalosidad?",
+      "opciones": [
+        "A) Una fase lútea deficiente (bajos niveles de Progesterona).",
+        "B) Un daño o atrofia de las Bolsas de Shaw por uso de la píldora.",
+        "C) Exploración interna del cérvix.",
+        "D) Ovulación tardía (Día 2 post-Cúspide).",
+        "E) Consumo excesivo de agua."
+      ],
+      "respuestas_correctas": ["A", "B"],
+      "explicacion": "La falta de sequedad o el flujo continuo post-Cúspide puede deberse a que la Progesterona no se elevó lo suficiente para activar la desecación (fase lútea deficiente), o a que el uso de anticonceptivos dañó o atrofió las Bolsas de Shaw [79]."
+    },
+    {
+      "id": 97,
+      "pregunta": "¿Qué representa el símbolo de la línea vertical (|) en la gráfica del MOB?",
+      "opciones": [
+        "A) Sensación húmeda, pero sin moco visible.",
+        "B) Un Patrón Básico Infértil (PBI) de flujo sin cambios.",
+        "C) Sequedad total: la mujer no siente ni ve nada en la vulva.",
+        "D) Un día de sangrado menstrual abundante.",
+        "E) El primer día de cambio."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "La línea vertical o 'Palito' (|) se utiliza para registrar la sequedad total, es decir, cuando la mujer no siente ni ve ningún flujo [55, 80, 81]."
+    },
+    {
+      "id": 98,
+      "pregunta": "¿Por qué razón el instructor debe desalentar a la mujer de realizar exploraciones o autoexámenes internos (dentro de la vagina) para observar el moco?",
+      "opciones": [
+        "A) La exploración interna puede introducir infecciones.",
+        "B) El moco se modifica al pasar por las Bolsas de Shaw, lo que confunde las observaciones internas.",
+        "C) Las observaciones deben hacerse exclusivamente en la vulva (externas).",
+        "D) La TCB es el único método válido para observaciones internas.",
+        "E) Para evitar la confusión con el fluido seminal."
+      ],
+      "respuestas_correctas": ["A", "B", "C"],
+      "explicacion": "Las observaciones son externas (vulva) porque el moco se altera al pasar por las Bolsas de Shaw. Las exploraciones internas confunden y aumentan el riesgo de infección [64, 66]."
+    },
+    {
+      "id": 99,
+      "pregunta": "Una mujer tiene un PBI de flujo sin cambios en un ciclo promedio (<35 días). ¿Cuál es el proceso correcto para la aplicación de las reglas?",
+      "opciones": [
+        "A) El PBI de flujo se establece inmediatamente en el primer ciclo.",
+        "B) Se espera el regreso del PBI por 15 días, y luego se aplican las RPD.",
+        "C) Se necesita que la usuaria registre tres ciclos de duración promedio para confirmar el PBI de flujo.",
+        "D) Las RPD (Regla 2 y 3) pueden aplicarse a partir del cuarto ciclo de registro, una vez confirmado el patrón.",
+        "E) La pareja puede tener relaciones sexuales a libre demanda en la fase lútea."
+      ],
+      "respuestas_correctas": ["C", "D"],
+      "explicacion": "Para un PBI de flujo en un ciclo promedio, se requieren tres ciclos de registro para confirmar que el patrón no cambia. Solo a partir del cuarto ciclo se pueden aplicar las Reglas de los Primeros Días (RPD) [7, 79, 82, 83]."
+    },
+    {
+      "id": 100,
+      "pregunta": "Si una pareja desea lograr el embarazo, ¿cómo deben aplicar la Regla de la Cúspide?",
+      "opciones": [
+        "A) Evitar las relaciones en los tres días posteriores a la Cúspide.",
+        "B) Tener relaciones sexuales en la mañana del Día Cúspide, y en las mañanas siguientes.",
+        "C) Se permite tener relaciones sexuales en el Día Cúspide y durante uno o dos días después.",
+        "D) Se deben evitar las relaciones durante los días de sensación resbalosa.",
+        "E) La regla de la Cúspide solo aplica para posponer, no para lograr el embarazo."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "Para lograr el embarazo, la pareja debe concentrar las relaciones sexuales en el Día Cúspide y los días inmediatamente posteriores (Día 1 y 2 post-Cúspide), ya que estos son los días de mayor posibilidad de concepción [19, 84]."
+    },
+	{
+      "id": 101,
+      "pregunta": "¿Cuáles son los seis requisitos fundamentales que deben cumplirse para la fertilidad humana, según los fundamentos del MOB?",
+      "opciones": [
+        "A) Trompas de Falopio permeables.",
+        "B) Endometrio saludable.",
+        "C) Ovulación con buenos niveles hormonales.",
+        "D) Cérvix sano.",
+        "E) Tiempo de supervivencia del óvulo de 48 horas."
+      ],
+      "respuestas_correctas": ["A", "B", "C", "D"],
+      "explicacion": "Los seis requisitos de la fertilidad humana son: Ovulación con buenos niveles hormonales, esperma sano, endometrio saludable, trompas de Falopio permeables, cérvix sano y una relación armoniosa. El tiempo de supervivencia del óvulo es de 24 horas [1, 2]."
+    },
+    {
+      "id": 102,
+      "pregunta": "¿En qué parte del tracto reproductivo femenino se produce habitualmente la fertilización del óvulo?",
+      "opciones": [
+        "A) En las criptas cervicales.",
+        "B) En el cérvix.",
+        "C) En el útero (endometrio).",
+        "D) En las trompas de Falopio.",
+        "E) En el ovario, inmediatamente después de la ovulación."
+      ],
+      "respuestas_correctas": ["D"],
+      "explicacion": "La fertilización se produce en el tracto reproductivo femenino, específicamente en las trompas de Falopio [1]."
+    },
+    {
+      "id": 103,
+      "pregunta": "En el registro diario del MOB, ¿por qué se considera que la sensación experimentada en la vulva es la observación más importante?",
+      "opciones": [
+        "A) La sensación es el indicador más preciso de la Progesterona alta.",
+        "B) La sensación puede ser percibida por la mujer durante todo el día.",
+        "C) La apariencia visible del moco puede ser engañosa.",
+        "D) La sensación en la vulva es menos propensa a ser alterada por el fluido seminal.",
+        "E) La mujer debe anotar la sensación más fértil experimentada en el día."
+      ],
+      "respuestas_correctas": ["B", "E"],
+      "explicacion": "La sensación es la observación más importante porque la mujer puede estar consciente de ella durante todo el día al moverse [3-5]. Además, debe registrar la sensación más fértil del día [6]."
+    },
+    {
+      "id": 104,
+      "pregunta": "¿Cuál es la duración normal (límites de la normalidad) de la Fase Lútea en un ciclo considerado fértil, si no ha ocurrido un embarazo?",
+      "opciones": [
+        "A) Exactamente 14 días.",
+        "B) Entre 7 y 10 días.",
+        "C) De 11 a 16 días.",
+        "D) Mayor a 16 días.",
+        "E) Entre 16 y 21 días."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "La fase lútea en un ciclo fértil debe durar entre 11 y 16 días [7, 8]. Una duración más corta (10 días o menos) se considera una fase lútea corta [9]."
+    },
+    {
+      "id": 105,
+      "pregunta": "La Regla 2 de los Primeros Días (RPD) requiere que el contacto genital se limite a noches alternas durante el PBI. ¿Cuál es la razón principal de esta restricción?",
+      "opciones": [
+        "A) Para evitar la sobrecarga de espermatozoides.",
+        "B) Para permitir que el fluido seminal se disipe/desaparezca en 24 horas.",
+        "C) Para que la mujer pueda verificar que el PBI permanece sin cambios al día siguiente.",
+        "D) Porque la fertilidad siempre inicia durante el día.",
+        "E) Para prevenir la excitación sexual y la consecuente producción de moco."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "La RPD 2 se aplica para permitir que el fluido seminal desaparezca y que la mujer pueda confirmar que el PBI (patrón de infertilidad) persiste, sin que la observación se vea comprometida por fluidos sexuales [7, 10]."
+    },
+    {
+      "id": 106,
+      "pregunta": "Respecto a la Regla 3 de los Primeros Días ('Espere y vea'), ¿cuándo y cómo se aplica si la interrupción del PBI no conduce a la Cúspide?",
+      "opciones": [
+        "A) Se aplica solamente si hay sangrado intermenstrual.",
+        "B) Se aplica ante cualquier interrupción de la sensación o apariencia del PBI.",
+        "C) Se espera el regreso del PBI por 3 días consecutivos antes de reanudar las relaciones en la 4ta noche.",
+        "D) Se espera la menstruación para confirmar el ciclo.",
+        "E) Se aplica inmediatamente la Regla de la Cúspide."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "La RPD 3 se aplica ante cualquier cambio que interrumpa el PBI. Si el PBI retorna, la pareja debe esperar 3 días de PBI antes de reanudar las relaciones en la noche del 4to día [7, 11]."
+    },
+    {
+      "id": 107,
+      "pregunta": "Según la simbología de graficación del MOB, ¿cómo se registra un día de sangrado menstrual abundante ('fuerte sangrado menstrual')?",
+      "opciones": [
+        "A) Palito vertical y color verde.",
+        "B) Tres punticos (goteo) y color rojo.",
+        "C) Círculo sin relleno y color amarillo.",
+        "D) Bolita rellena (negra) y color rojo.",
+        "E) Letra 'M' y color rojo."
+      ],
+      "respuestas_correctas": ["D"],
+      "explicacion": "El sangrado menstrual fuerte se registra con un círculo relleno (bolita negra) y el color rojo, o simplemente la bolita rellena si se usan solo símbolos [12]."
+    },
+    {
+      "id": 108,
+      "pregunta": "Según la simbología de graficación, ¿cómo se registra un día de goteo o sangrado muy leve ('spotting')?",
+      "opciones": [
+        "A) Tres puntos (• • •) y color rojo o verde.",
+        "B) Línea horizontal (---).",
+        "C) Tres puntos (• • •) y color rojo o café.",
+        "D) Círculo con una 'X'.",
+        "E) Círculo con una 'o'."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "El sangrado de goteo (spotting) se registra con tres puntos (• • •) [13]. Aunque los colores varían, se usa en días donde hay sangrado leve."
+    },
+    {
+      "id": 109,
+      "pregunta": "Si una mujer tiene un Patrón Básico Infértil (PBI) de flujo sin cambios en ciclos de duración promedio (hasta 35 días), ¿cuánto tiempo de registro se requiere para aplicar las Reglas de los Primeros Días (RPD)?",
+      "opciones": [
+        "A) Un ciclo completo.",
+        "B) Dos semanas de registro con abstinencia.",
+        "C) Tres ciclos de registro para confirmar el patrón.",
+        "D) A partir del cuarto ciclo se aplican las RPD.",
+        "E) El PBI de flujo se establece inmediatamente."
+      ],
+      "respuestas_correctas": ["C", "D"],
+      "explicacion": "Para un PBI de flujo en ciclos promedio, se necesitan registrar tres ciclos para confirmar que el patrón no cambia. Las reglas se aplican a partir del cuarto ciclo [14-16]."
+    },
+    {
+      "id": 110,
+      "pregunta": "¿Cuál es el origen del flujo que constituye un PBI de flujo sin cambios en un ciclo de menos de 35 días?",
+      "opciones": [
+        "A) Proviene de las criptas S del cérvix.",
+        "B) Se debe a la descamación de las paredes vaginales.",
+        "C) Es el desprendimiento de la parte baja del tapón de moco G.",
+        "D) Es un sangrado de rompimiento (breakthrough).",
+        "E) Es moco L, que fluye continuamente."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "En ciclos de menos de 35 días, el flujo del PBI proviene del desprendimiento o descamación de la parte baja del tapón de moco G [17-19]."
+    },
+    {
+      "id": 111,
+      "pregunta": "¿Cuál es el origen del flujo que constituye un PBI de flujo sin cambios en un ciclo de más de 35 días (ciclo largo)?",
+      "opciones": [
+        "A) Proviene del desprendimiento de la parte baja del tapón de moco G.",
+        "B) Proviene de las criptas P, sin causar ovulación.",
+        "C) Se debe a la descamación de las células epiteliales de las paredes vaginales.",
+        "D) Es un exudado linfático.",
+        "E) Es una respuesta a niveles de estrógenos ligeramente elevados y constantes."
+      ],
+      "respuestas_correctas": ["C", "E"],
+      "explicacion": "En ciclos largos, el flujo del PBI proviene de la descamación de las células de las paredes vaginales [17-20]. Esto es estimulado por niveles de estrógenos ligeramente elevados y constantes."
+    },
+    {
+      "id": 112,
+      "pregunta": "¿Cuál es la Regla de la Cúspide y cuáles son los dos factores que justifican la espera de 3 días post-Cúspide?",
+      "opciones": [
+        "A) La ovulación ocurre exactamente el Día Cúspide.",
+        "B) La ovulación puede ocurrir en el Día Cúspide, al día siguiente o hasta el segundo día después (Día 2 post-Cúspide).",
+        "C) El óvulo tiene un tiempo de supervivencia máximo de 24 horas.",
+        "D) La Regla es evitar las relaciones desde el comienzo del día 4 post-Cúspide.",
+        "E) Evitar relaciones desde el comienzo del día 4 post-Cúspide y hasta el inicio del próximo sangrado."
+      ],
+      "respuestas_correctas": ["B", "C", "E"],
+      "explicacion": "La regla de la Cúspide es que a partir del cuarto día (mañana del Día 4) ya hay infertilidad [21, 22]. Los 3 días consideran la variabilidad de la ovulación (hasta 48 horas después) y la supervivencia del óvulo (24 horas) [7, 23]."
+    },
+    {
+      "id": 113,
+      "pregunta": "Para la pareja que desea lograr el embarazo, ¿cuáles son las recomendaciones clave del Método de la Ovulación Billings®?",
+      "opciones": [
+        "A) Aplicar las Reglas de los Primeros Días (RPD) para reconocer el cambio hacia la fertilidad.",
+        "B) Posponga las relaciones sexuales hasta la sensación resbalosa en la vulva.",
+        "C) Concentrar las relaciones sexuales en el Día Cúspide y durante uno o dos días después de la Cúspide.",
+        "D) Aplicar la Regla de la Cúspide de abstinencia por 3 días.",
+        "E) Tener relaciones sexuales diarias durante todo el ciclo, incluyendo el PBI."
+      ],
+      "respuestas_correctas": ["A", "B", "C"],
+      "explicacion": "Para lograr el embarazo se debe usar las RPD para identificar el inicio fértil, posponer las relaciones hasta la sensación resbalosa y concentrar las relaciones en la Cúspide y los días 1 y 2 posteriores [17, 24-26]."
+    },
+    {
+      "id": 114,
+      "pregunta": "¿Por qué es importante enseñar todas las reglas del MOB (RPD 1, 2, 3 y Regla Cúspide) a una pareja que busca el embarazo?",
+      "opciones": [
+        "A) Para asegurar que la pareja no caiga en el pecado.",
+        "B) Para que puedan reconocer y aplicar las RPD y la Regla Cúspide adecuadamente.",
+        "C) Para que estén conscientes de las reglas del espaciamiento en caso de que cambien de intención.",
+        "D) Solo se deben enseñar las reglas relevantes para la concepción.",
+        "E) Para que puedan identificar el tiempo de máxima fertilidad."
+      ],
+      "respuestas_correctas": ["B", "C", "E"],
+      "explicacion": "Es crucial enseñar todas las reglas. Aunque se enfocan en la concepción, deben conocer la aplicación completa para reconocer la fertilidad óptima y también por si deciden cambiar de intención y posponer el embarazo más adelante [17, 27]."
+    },
+    {
+      "id": 115,
+      "pregunta": "Cuando una jovencita experimenta su primer sangrado (menarquia), ¿qué implicación tiene este sangrado respecto a la ovulación?",
+      "opciones": [
+        "A) Indica que ha ocurrido una ovulación en ese ciclo.",
+        "B) El primer sangrado no indica necesariamente que se haya producido una ovulación.",
+        "C) El ciclo puede ser largo y anovulatorio.",
+        "D) Es un signo de que el sistema reproductivo ha madurado completamente.",
+        "E) Los ciclos son inmediatamente regulares."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "El primer sangrado en la pubertad no indica que se haya producido una ovulación. Es un ciclo que puede ser irregular, largo o anovulatorio, lo que se considera una variación normal del continuum ovárico [17, 28]."
+    },
+    {
+      "id": 116,
+      "pregunta": "Durante la lactancia, ¿qué efecto tiene la Prolactina elevada sobre las hormonas ovulatorias?",
+      "opciones": [
+        "A) Estimula la liberación de Estrógeno y Progesterona.",
+        "B) Aumenta la producción de Moco S y Moco P.",
+        "C) Suprime la liberación de la Hormona Folículo Estimulante (FSH) y Luteinizante (LH).",
+        "D) Mantiene los niveles de Estrógeno bajos, prolongando la infertilidad.",
+        "E) Causa ciclos largos y regulares."
+      ],
+      "respuestas_correctas": ["C", "D"],
+      "explicacion": "La Prolactina, necesaria para la producción de leche, suprime la liberación de FSH y LH, lo que mantiene bajos los niveles de Estrógeno y prolonga la infertilidad [29, 30]."
+    },
+    {
+      "id": 117,
+      "pregunta": "¿Qué factores en el patrón de alimentación del bebé pueden influir en el retorno de la fertilidad de la madre lactante?",
+      "opciones": [
+        "A) El inicio de las mamadas nocturnas.",
+        "B) La discontinuación o reducción de las mamadas nocturnas.",
+        "C) El aumento de la frecuencia de las mamadas.",
+        "D) La introducción de la alimentación complementaria (fórmula o sólidos).",
+        "E) La edad del bebé (a partir de los 6 meses)."
+      ],
+      "respuestas_correctas": ["B", "D"],
+      "explicacion": "El patrón de alimentación es clave. La discontinuación de las mamadas nocturnas y la introducción de alimentación complementaria (fórmula) reducen la supresión de la Prolactina, influyendo en el retorno de la fertilidad [29]."
+    },
+    {
+      "id": 118,
+      "pregunta": "¿Cuál es la ventaja de enseñar el MOB a una mujer que amamanta, en lugar de pedirle que confíe únicamente en el Método de la Amenorrea de la Lactancia (MELA)?",
+      "opciones": [
+        "A) El MOB es más barato y no requiere dispositivos.",
+        "B) El MOB permite reconocer el regreso de la fertilidad mediante el moco cervical, antes del primer sangrado.",
+        "C) El MELA es ineficaz después de los 6 meses.",
+        "D) El MOB puede aplicarse inmediatamente si la fertilidad regresa antes de lo esperado.",
+        "E) El MOB se basa en la TCB, que es más precisa."
+      ],
+      "respuestas_correctas": ["B", "D"],
+      "explicacion": "El MOB permite a la mujer reconocer los signos del regreso de la fertilidad, como el moco cervical, y aplicar las reglas antes de que el primer sangrado o ovulación ocurra, ofreciendo mayor control que el MELA [29]."
+    },
+    {
+      "id": 119,
+      "pregunta": "Una mujer en la premenopausia puede experimentar cambios en su ciclo. ¿Cuáles son algunas de estas variaciones esperadas?",
+      "opciones": [
+        "A) Ausencia de sangrado (amenorrea) durante más de 12 meses.",
+        "B) Ciclos irregulares (largos o cortos).",
+        "C) Reducción del síntoma mucoso por falta de respuesta cervical.",
+        "D) Tiempos de infertilidad prolongada.",
+        "E) Sofocones y elevación constante de estrógenos."
+      ],
+      "respuestas_correctas": ["B", "C", "D"],
+      "explicacion": "En la premenopausia hay irregularidad de los ciclos (largos o cortos), periodos de infertilidad prolongada y una disminución del síntoma mucoso debido a la reducción de la respuesta cervical a las hormonas [31]."
+    },
+    {
+      "id": 120,
+      "pregunta": "En la premenopausia, el sangrado sin Cúspide se denomina 'Sangrado de Retiro' (breakthrough). ¿Qué implicación tiene este tipo de sangrado en la identificación de la fase lútea?",
+      "opciones": [
+        "A) Confirma el inicio de una fase lútea normal.",
+        "B) Demuestra que el folículo luteinizó sin liberar el óvulo (LUF).",
+        "C) Indica que no hubo ovulación en ese ciclo.",
+        "D) Ocurre después de una caída de Progesterona y Estrógeno.",
+        "E) Ocurre por una caída de los estrógenos, sin haber estado precedido por una Cúspide."
+      ],
+      "respuestas_correctas": ["C", "E"],
+      "explicacion": "El sangrado de retiro ocurre por una caída de estrógenos, sin ovulación previa. Si no hay ovulación, no hay fase lútea definida ni identificación de Cúspide [32]."
+    },
+    {
+      "id": 121,
+      "pregunta": "Si la gráfica del MOB de una usuaria revela un sangrado anormal o un patrón inusual para su etapa de vida, ¿cuál es el consejo que debe dar el instructor?",
+      "opciones": [
+        "A) Asumir que es estrés y recomendar una semana de descanso.",
+        "B) Modificar las reglas del MOB para adaptarse al sangrado.",
+        "C) Derivar a la mujer para que busque un diagnóstico y manejo médico adecuado.",
+        "D) Indicarle que espere tres ciclos para ver si se normaliza.",
+        "E) Recordarle que el MOB sirve para monitorear su salud."
+      ],
+      "respuestas_correctas": ["C", "E"],
+      "explicacion": "La gráfica es un monitor de la salud reproductiva. Ante un sangrado o patrón anormal (como resbalosidad prolongada), el instructor debe referir a la mujer para que busque un diagnóstico y tratamiento médico [31, 33]."
+    },
+    {
+      "id": 122,
+      "pregunta": "Durante el análisis inicial de la gráfica de una usuaria nueva, ¿qué preguntas debe priorizar el instructor para asegurar que el registro es preciso?",
+      "opciones": [
+        "A) ¿Qué quiso decir la mujer con las palabras que usó para describir su sensación?",
+        "B) ¿Escribió una sensación para cada día?",
+        "C) ¿Qué significaron las palabras escritas en días diferentes?",
+        "D) ¿Cuál era el tamaño de los coágulos durante la menstruación?",
+        "E) ¿La sensación fue de la misma intensidad en todos los días de sequedad?"
+      ],
+      "respuestas_correctas": ["A", "B", "C", "E"],
+      "explicacion": "El instructor debe ser un detective, preguntando qué significan las palabras de la usuaria, si las usó todos los días y si la intensidad del patrón sin cambios es consistente (ej. sequedad/humedad) [4, 34]."
+    },
+    {
+      "id": 123,
+      "pregunta": "¿Qué criterios en la gráfica de una pareja que busca el embarazo podrían indicar la necesidad de derivación médica (subfertilidad)?",
+      "opciones": [
+        "A) Un PBI seco (|) de larga duración.",
+        "B) Fase lútea corta de manera persistente (10 días o menos).",
+        "C) Falta de identificación de la Cúspide o patrón anormal de moco.",
+        "D) Ciclos regulares de 28 días.",
+        "E) Sangrado uterino anormal o goteo en la fase lútea."
+      ],
+      "respuestas_correctas": ["B", "C", "E"],
+      "explicacion": "Patrones como la FLC persistente, falta de Cúspide o sangrado anormal son indicadores de disfunción hormonal y justifican la derivación para investigación médica adicional [27, 35]."
+    },
+    {
+      "id": 124,
+      "pregunta": "¿Cuánto tiempo de registro (aproximadamente) se considera realista antes de derivar a una pareja joven (mujer menor de 37 años) que busca el embarazo, si sus patrones son aparentemente normales y están aplicando correctamente las reglas?",
+      "opciones": [
+        "A) Tres ciclos, para confirmar la Cúspide.",
+        "B) Seis meses.",
+        "C) Un año de registro continuo (aproximadamente 10 ciclos).",
+        "D) Inmediatamente, si hay sequedad continua.",
+        "E) Cuatro meses."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "Para una mujer menor de 37 años, si los patrones son normales y la pareja tiene relaciones en la ventana óptima de fertilidad, esperar 10 ciclos (aproximadamente un año) es un periodo realista antes de derivar [27, 35]."
+    },
+    {
+      "id": 125,
+      "pregunta": "El Método de la Ovulación Billings® tiene una sólida base científica. ¿Qué elementos confirman esta validación?",
+      "opciones": [
+        "A) Más de 850,000 estudios hormonales patentados.",
+        "B) Observaciones clínicas de los Dres. John y Evelyn Billings durante más de 50 años.",
+        "C) La especificación del moco cervical por el Profesor Odeblad.",
+        "D) El desarrollo de un monitor hormonal por parte de Won Colombia.",
+        "E) La alta efectividad en comparación con el Método del Ritmo."
+      ],
+      "respuestas_correctas": ["A", "B", "C"],
+      "explicacion": "El MOB se basa en una verificación científica con más de 850,000 estudios hormonales. Fue desarrollado por los Dres. Billings y validado por los estudios de moco cervical del Profesor Odeblad [36-38]."
+    },
+    {
+      "id": 126,
+      "pregunta": "¿Cuáles son las razones para aplicar la Regla 1 de los Primeros Días (evitar relaciones durante el sangrado menstrual abundante)?",
+      "opciones": [
+        "A) La fertilidad siempre regresa después del día 10.",
+        "B) El sangrado puede ocultar la aparición del moco cervical fértil.",
+        "C) La ovulación puede ocurrir muy temprano en el ciclo (Día 5).",
+        "D) Se evita por higiene y para prevenir infecciones.",
+        "E) El sangrado abundante causa dolor postcoital."
+      ],
+      "respuestas_correctas": ["B", "C", "D"],
+      "explicacion": "La RPD 1 se aplica porque el sangrado puede ocultar el moco fértil, especialmente en ciclos cortos, y por razones de higiene y prevención de infecciones [39-41]."
+    },
+    {
+      "id": 127,
+      "pregunta": "¿De qué manera el Método de la Ovulación Billings® beneficia el bienestar de la pareja y la familia?",
+      "opciones": [
+        "A) Elimina totalmente la abstinencia en todos los ciclos.",
+        "B) Fomenta la comunicación y el diálogo conyugal.",
+        "C) Permite a la pareja tomar decisiones de tener o no tener hijos de manera responsable.",
+        "D) Asegura que la mujer quede embarazada en los primeros 6 meses.",
+        "E) Ayuda a monitorear la salud reproductiva, facilitando la detección de trastornos."
+      ],
+      "respuestas_correctas": ["B", "C", "E"],
+      "explicacion": "El MOB contribuye al bienestar de la pareja al mejorar la comunicación conyugal, fomentar la paternidad responsable (tomar decisiones) y ser un monitor de la salud reproductiva [42-44]."
+    },
+    {
+      "id": 128,
+      "pregunta": "En la simbología de graficación, ¿cuál es el símbolo utilizado para el primer día de cambio del PBI, que indica el inicio potencial de la ventana fértil?",
+      "opciones": [
+        "A) El palito vertical (|).",
+        "B) La X de Cúspide.",
+        "C) El signo igual (=).",
+        "D) Círculo sin relleno (o).",
+        "E) Círculo con una 'O'."
+      ],
+      "respuestas_correctas": ["D"],
+      "explicacion": "El símbolo de círculo sin relleno (o) se utiliza para marcar el primer día de cambio del PBI, indicando el inicio de la posible fertilidad [45, 46]."
+    },
+    {
+      "id": 129,
+      "pregunta": "En la simbología de graficación del MOB, ¿cuál es el símbolo que se coloca sobre el día cúspide y qué representa?",
+      "opciones": [
+        "A) Palito vertical (infertilidad).",
+        "B) La X (Cúspide, último día resbaloso).",
+        "C) El signo igual (=) (PBI).",
+        "D) Círculo sin relleno (posible fertilidad).",
+        "E) La letra R (Relación sexual)."
+      ],
+      "respuestas_correctas": ["B"],
+      "explicacion": "La X se coloca sobre el círculo (o el símbolo que corresponda) para señalar el Día Cúspide, que es el último día de sensación resbalosa [47-49]."
+    },
+    {
+      "id": 130,
+      "pregunta": "Después de la identificación de la Cúspide, ¿qué símbolos se utilizan para registrar los tres días de espera (Días 1, 2 y 3 post-Cúspide)?",
+      "opciones": [
+        "A) La X y el número 1, 2, 3.",
+        "B) El palito vertical y el número 1, 2, 3.",
+        "C) El signo igual (=) y el número 1, 2, 3.",
+        "D) El palito o igual, y el número 1, 2, 3 (encima de la descripción del día).",
+        "E) El círculo sin relleno y el número 1, 2, 3."
+      ],
+      "respuestas_correctas": ["D"],
+      "explicacion": "Para los tres días post-Cúspide se utiliza el palito (|) o el igual (=) (dependiendo si la sensación es seca o de flujo pegajoso) junto con los números 1, 2 y 3, indicando el conteo y la infertilidad de esa fase [47, 49]."
+    },
+    {
+      "id": 131,
+      "pregunta": "En un ciclo de duración promedio (35 días o menos), ¿cuántos Patrones Básicos Infériles (PBI) puede experimentar la mujer?",
+      "opciones": [
+        "A) Se pueden experimentar dos PBI (seco y flujo).",
+        "B) Solo uno, ya sea seco o de flujo sin cambios.",
+        "C) Puede experimentar hasta tres PBI.",
+        "D) Tantos como interrupciones haya.",
+        "E) Cero, si la ovulación es temprana."
+      ],
+      "respuestas_correctas": ["B"],
+      "explicacion": "En ciclos de hasta 35 días, solo se da un patrón básico de infertilidad. La presencia de más de un PBI es característico de ciclos largos (mayor a 35 días) [14, 50-52]."
+    },
+    {
+      "id": 132,
+      "pregunta": "¿Qué evento obligaría al instructor a anular una Cúspide que ya ha sido marcada y reanudar las observaciones?",
+      "opciones": [
+        "A) Un sangrado menstrual que ocurre el Día 3 post-Cúspide.",
+        "B) La aparición de sensación de humedad o flujo pegajoso el Día 1 post-Cúspide.",
+        "C) La aparición de sensación resbalosa o lubricante en los días 1, 2 o 3 post-Cúspide.",
+        "D) Un día de relación sexual no anotado en los 3 días de espera.",
+        "E) Un Patrón Básico Infértil (PBI) que retorna después de la Cúspide."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "La Cúspide es el ÚLTIMO día de sensación resbalosa. Si esta sensación retorna después de que se ha marcado la Cúspide, la cúspide se anula y la mujer debe seguir observando para identificar la cúspide real [53, 54]."
+    },
+    {
+      "id": 133,
+      "pregunta": "Para la instrucción inicial de una usuaria, ¿cuáles son las indicaciones correctas sobre cómo debe realizar sus observaciones para el registro?",
+      "opciones": [
+        "A) La observación más importante se hace internamente (tacto cervical).",
+        "B) Las observaciones deben hacerse en la vulva (externamente).",
+        "C) Debe anotar lo que más se presentó en el día.",
+        "D) Debe anotar la sensación o apariencia más fértil del día.",
+        "E) Evitar el uso de protectores, copas menstruales o tampones para no interferir con la sensación."
+      ],
+      "respuestas_correctas": ["B", "D", "E"],
+      "explicacion": "Las observaciones son externas, en la vulva, y se debe anotar la sensación más fértil del día. No se recomienda el uso de tampones o copa menstrual ya que interfieren con la sensación [6, 55, 56]."
+    },
+    {
+      "id": 134,
+      "pregunta": "Si una mujer lactante desea espaciar los embarazos, ¿qué procedimiento debe seguirse cuando se está regresando a la fertilidad?",
+      "opciones": [
+        "A) Esperar la primera menstruación y luego graficar.",
+        "B) Empezar el registro inmediatamente después de las 3 semanas postparto.",
+        "C) Iniciar un registro de 14 días con abstinencia para establecer el PBI.",
+        "D) Aplicar las Reglas 2 y 3 de los Primeros Días una vez establecido el PBI.",
+        "E) Tener relaciones sexuales a libre demanda hasta que aparezca el moco fértil."
+      ],
+      "respuestas_correctas": ["B", "C", "D"],
+      "explicacion": "La mujer debe iniciar el registro pronto (después de 3 semanas postparto). Se requiere un registro de 14 días sin contacto genital para establecer el PBI, y una vez definido, se aplican las RPD 2 y 3 [10, 57]."
+    },
+    {
+      "id": 135,
+      "pregunta": "El Patrón Básico Infértil (PBI) combinado es una variante común en ciclos largos. ¿Qué lo caracteriza?",
+      "opciones": [
+        "A) Es un patrón constante de flujo espeso y blanco.",
+        "B) Se compone de días secos y días de flujo sin cambios, alternándose.",
+        "C) Siempre progresa a una Cúspide.",
+        "D) Está asociado a niveles de estrógenos fluctuantes pero insuficientes para provocar la ovulación.",
+        "E) Es un PBI que no cambia por más de 35 días."
+      ],
+      "respuestas_correctas": ["B", "D"],
+      "explicacion": "El PBI combinado se da en ciclos largos y es la alternancia de días secos y días de flujo sin cambios [50]. Esto se debe a que los estrógenos suben y bajan de manera fluctuante sin llegar al umbral de la ovulación [17]."
+    },
+    {
+      "id": 136,
+      "pregunta": "En el MOB, ¿cuál es la duración que define un ciclo menstrual como 'ciclo largo'?",
+      "opciones": [
+        "A) Más de 28 días.",
+        "B) Más de 35 días.",
+        "C) Más de 40 días.",
+        "D) Más de 16 días (fase lútea extendida).",
+        "E) Más de 90 días (amenorrea)."
+      ],
+      "respuestas_correctas": ["B"],
+      "explicacion": "Un ciclo largo es aquel que dura más de 35 días. Un ciclo de duración promedio es de hasta 35 días [8, 58]."
+    },
+    {
+      "id": 137,
+      "pregunta": "Una mujer que ha establecido un Patrón Básico Infértil (PBI) seco, aplica la Regla 2 RPD. Si un día identifica goteo ('spotting') sin ningún otro cambio en la sensación, ¿cuáles son las implicaciones?",
+      "opciones": [
+        "A) Debe suspender las relaciones sexuales y aplicar inmediatamente la Regla 3 ('Espere y vea').",
+        "B) El goteo puede ser considerado como parte de la infertilidad, y las relaciones están disponibles.",
+        "C) Debe esperar el regreso del PBI seco por 3 días.",
+        "D) Debe asumir que está embarazada.",
+        "E) Indica que el PBI anterior ya no es válido."
+      ],
+      "respuestas_correctas": ["A", "C"],
+      "explicacion": "Cualquier goteo o sangrado intermenstrual es una interrupción del PBI (Regla 3). Debe abstenerse y esperar para ver si regresa el PBI y luego aplicar el conteo de 3 días [11, 59, 60]."
+    },
+    {
+      "id": 138,
+      "pregunta": "Si después de una Cúspide correctamente identificada, la Fase Lútea de la mujer dura más de 16 días, ¿qué se debe considerar inmediatamente?",
+      "opciones": [
+        "A) Que la Cúspide fue marcada incorrectamente.",
+        "B) Un ciclo infértil.",
+        "C) La necesidad de realizar una prueba de embarazo.",
+        "D) Un aumento anormal de la Progesterona.",
+        "E) Que el PBI se ha extendido."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "Si la fase lútea dura más de 16 días, es un signo de que el mecanismo ovulatorio ha funcionado y el embarazo ha ocurrido. La recomendación es realizar una prueba de embarazo [61]."
+    },
+    {
+      "id": 139,
+      "pregunta": "En ciclos largos o con ovulación retrasada, si la mujer experimenta un Patrón Básico Infértil (PBI) de flujo o PBI combinado, ¿cuánto tiempo de registro con abstinencia se requiere para establecer ese patrón sin cambios?",
+      "opciones": [
+        "A) Tres ciclos consecutivos.",
+        "B) Quince días (dos semanas) de registro con abstinencia y sin sangrado.",
+        "C) Un mes completo de registro.",
+        "D) Seis meses de registro continuo.",
+        "E) Es imposible establecerlo sin la menstruación."
+      ],
+      "respuestas_correctas": ["B"],
+      "explicacion": "Cuando la ovulación se retrasa, dos semanas (15 días) de observación con abstinencia son más que suficientes para establecer el PBI de flujo o combinado, ya que el cuerpo muestra una estabilidad hormonal [62, 63]."
+    },
+    {
+      "id": 140,
+      "pregunta": "Al inicio del registro de una usuaria, ¿por qué razón el instructor recomienda marcar el PBI de flujo inicial con el círculo vacío (o) en lugar del símbolo 'igual' (=)?",
+      "opciones": [
+        "A) Porque es el primer ciclo y no se ha confirmado que sea infértil.",
+        "B) El círculo vacío siempre indica flujo.",
+        "C) La bolita se utiliza para indicar fertilidad potencial hasta que el patrón se confirma.",
+        "D) Porque el 'igual' (=) solo se usa en la fase lútea.",
+        "E) El símbolo 'igual' solo se usa en ciclos largos."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "Al principio se usa el círculo vacío (o) para cualquier flujo diferente a sequedad, hasta que el instructor confirma que ese flujo es, de hecho, un Patrón Básico Infértil (PBI) sin cambios. Una vez confirmado, se usa el 'igual' (=) [64]."
+    },
+    {
+      "id": 141,
+      "pregunta": "Si el Patrón Básico Infértil (PBI) de la mujer es de sequedad total, ¿cuántos ciclos de registro se necesitan para que pueda aplicar las Reglas de los Primeros Días (RPD)?",
+      "opciones": [
+        "A) Un solo ciclo de registro es suficiente.",
+        "B) Tres ciclos, al igual que el PBI de flujo.",
+        "C) Seis meses de registro.",
+        "D) Solo dos semanas de registro.",
+        "E) Solo se aplica la RPD 1."
+      ],
+      "respuestas_correctas": ["A"],
+      "explicacion": "Si el PBI es seco, es infertilidad. No es necesario esperar tres ciclos. Con un solo ciclo es suficiente para empezar a aplicar las reglas, ya que la sequedad es un indicador de bajos niveles hormonales [65]."
+    },
+    {
+      "id": 142,
+      "pregunta": "La Ficha de Inscripción en la plataforma del MOB incluye información de salud de la usuaria. ¿Qué tipos de antecedentes son importantes de recolectar para interpretar la gráfica?",
+      "opciones": [
+        "A) Datos sobre embarazos previos (abortos, partos).",
+        "B) Patologías diagnosticadas (miomas, endometriosis).",
+        "C) Tratamientos previos (cirugías, quimioterapia).",
+        "D) Exposición a sustancias tóxicas en el lugar de trabajo.",
+        "E) El peso exacto de la usuaria al momento de la inscripción."
+      ],
+      "respuestas_correctas": ["A", "B", "C", "D"],
+      "explicacion": "La ficha de inscripción recolecta datos de salud relevantes (embarazos, patologías, tratamientos, exposiciones tóxicas) que son clave para comprender por qué la gráfica puede estar desafiando los patrones normales [66, 67]."
+    },
+    {
+      "id": 143,
+      "pregunta": "Después de que el instructor preinscribe a una usuaria en la plataforma, ¿qué paso debe seguir la usuaria para completar el registro y obtener acceso a su gráfica?",
+      "opciones": [
+        "A) El instructor le proporciona el usuario y la clave directamente.",
+        "B) Debe diligenciar un link enviado por el instructor para el tratamiento de datos personales.",
+        "C) Debe solicitar sus credenciales de acceso a la gráfica a través del chatbot (LIN) de Telegram.",
+        "D) Debe asistir al primer seguimiento presencial.",
+        "E) El instructor debe finalizar el proceso de registro en su plataforma."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "La usuaria debe completar su registro mediante el link enviado por el chatbot para aceptar el tratamiento de datos. Luego, debe solicitar sus credenciales de acceso (usuario y clave) a través del chatbot [68, 69]."
+    },
+    {
+      "id": 144,
+      "pregunta": "La plataforma de registro del MOB utiliza colores para monitorear la puntualidad de la usuaria. ¿Qué indica el color azul en la gráfica?",
+      "opciones": [
+        "A) La usuaria no ha registrado por dos o más días.",
+        "B) La usuaria está registrando diariamente (super juiciosa).",
+        "C) La usuaria está registrando al día siguiente (lila).",
+        "D) La usuaria está en la fase infértil.",
+        "E) La usuaria está en la fase de aprendizaje."
+      ],
+      "respuestas_correctas": ["B"],
+      "explicacion": "Los colores de monitoreo indican la puntualidad. El color azul significa que la usuaria está registrando diariamente [46]."
+    },
+    {
+      "id": 145,
+      "pregunta": "¿Cuál es el propósito de que el instructor diligencie la Ficha de Seguimiento después de cada encuentro con la usuaria?",
+      "opciones": [
+        "A) Para actualizar los datos de salud de la usuaria.",
+        "B) Para registrar la evolución de la enseñanza y el cumplimiento de las reglas.",
+        "C) Para que el tutor pueda evaluar el progreso de la usuaria.",
+        "D) Para asegurar que la usuaria no confunda el fluido seminal con el moco.",
+        "E) Para cobrar por los servicios de la asesoría."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "La ficha de seguimiento registra la evolución de la enseñanza, el cumplimiento de las reglas y la comprensión de los conceptos. Esto permite al tutor (o a Won Colombia) monitorear el proceso de la usuaria [70, 71]."
+    },
+    {
+      "id": 146,
+      "pregunta": "¿Cuáles de las siguientes etapas en la vida reproductiva de la mujer se consideran situaciones de ovulación retrasada o ciclos largos (variantes del Continuum Ovárico)?",
+      "opciones": [
+        "A) Menarquia (pubertad).",
+        "B) Lactancia y destete.",
+        "C) Premenopausia.",
+        "D) Uso de anticonceptivos hormonales (pospíldora).",
+        "E) Ciclos regulares de 28 días."
+      ],
+      "respuestas_correctas": ["A", "B", "C", "D"],
+      "explicacion": "Estas son etapas donde la ovulación se retrasa, lo cual es considerado una respuesta normal del organismo (variantes del continuum): Menarquia, lactancia, pospíldora, premenopausia y estrés [72-74]."
+    },
+    {
+      "id": 147,
+      "pregunta": "El rol del instructor incluye la exigencia. ¿Qué implica esto al revisar la gráfica de la usuaria?",
+      "opciones": [
+        "A) No juzgarla, pero exigirle que tenga información precisa en la gráfica.",
+        "B) Pedirle que corrija los símbolos incorrectos o las descripciones erradas.",
+        "C) Recomendarle que se abstenga por un ciclo completo si no registra bien.",
+        "D) Exigirle que el amor en el matrimonio también implica corrección en las anotaciones.",
+        "E) Revisar la gráfica todos los días sin notificar a la usuaria."
+      ],
+      "respuestas_correctas": ["A", "B", "D"],
+      "explicacion": "El amor implica exigencia y corrección. El instructor debe exigir información precisa, corregir errores en la gráfica (símbolos, descripciones) y recordar que la corrección es parte del amor [75, 76]."
+    },
+    {
+      "id": 148,
+      "pregunta": "¿Por qué es fundamental que la usuaria registre las relaciones sexuales en la gráfica, especialmente en la fase preovulatoria, si se está espaciando el embarazo?",
+      "opciones": [
+        "A) Para asegurar la fidelidad conyugal.",
+        "B) Para que el instructor sepa si la pareja está teniendo relaciones.",
+        "C) El fluido seminal puede causar humedad que se confunde con el moco fértil.",
+        "D) Si la mujer ve un cambio (humedad) y no anota la relación, el instructor puede deducir erróneamente un cambio hormonal.",
+        "E) Para que la mujer se dé cuenta de que el esperma muere en el PBI."
+      ],
+      "respuestas_correctas": ["C", "D"],
+      "explicacion": "El registro es crucial porque la humedad o resbalosidad causada por el fluido seminal puede ser confundida con un cambio hormonal. Si no se anota la relación, el instructor puede interpretar incorrectamente la gráfica [77, 78]."
+    },
+    {
+      "id": 149,
+      "pregunta": "Una vez aplicada la Regla de la Cúspide y completado el conteo de 3 días, ¿qué tipo de flujos o sensaciones son consideradas infértiles en la Fase Lútea (post-Cúspide)?",
+      "opciones": [
+        "A) Sensación de sequedad total.",
+        "B) Flujo pegajoso o espeso.",
+        "C) Sensación resbalosa o lubricante.",
+        "D) Sangrado de goteo (spotting).",
+        "E) Cualquier flujo o sensación diferente a la sensación resbalosa."
+      ],
+      "respuestas_correctas": ["A", "B", "D", "E"],
+      "explicacion": "La Fase Lútea es infértil. Cualquier sensación o flujo (seca, pegajosa, goteo) es normal en esta fase. El único evento que anularía la Cúspide es el retorno de la sensación resbalosa [79, 80]."
+    },
+    {
+      "id": 150,
+      "pregunta": "Durante la menstruación, ¿cuáles de los siguientes son indicadores de un sangrado anormal o una posible hemorragia que requiere consulta médica?",
+      "opciones": [
+        "A) Coágulos del tamaño de una moneda (2 cm).",
+        "B) Coágulos más grandes que una tapa de gaseosa.",
+        "C) La necesidad de cambiar 4 o más toallas higiénicas grandes al día.",
+        "D) Sangrado de duración normal (3 a 7 días).",
+        "E) Un sangrado muy leve que solo requiere un protector diario."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "Los coágulos de hasta 2 cm son normales. Un sangrado es anormal si hay coágulos más grandes que una tapa de gaseosa, o si se necesitan más de cuatro toallas higiénicas grandes al día, indicando una posible hemorragia [52]."
+    },
+	{
+      "id": 151,
+      "pregunta": "¿Cuál es la principal restricción que deben cumplir los instructores del MOB respecto a la sugerencia de tratamientos o suplementos médicos?",
+      "opciones": [
+        "A) Pueden sugerir suplementos si la usuaria ha dejado recientemente la anticoncepción hormonal.",
+        "B) Deben abstenerse de recetar o sugerir cualquier tratamiento o suplemento.",
+        "C) Su única recomendación debe ser visitar a un médico en caso de anormalidad.",
+        "D) Pueden sugerir remedios naturales si tienen conocimiento herbal.",
+        "E) Pueden recomendar la toma de vitaminas si la usuaria está amamantando."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "Los instructores no tienen la potestad de recetar ni sugerir tratamientos, medicamentos o suplementos [1]. Su rol es la enseñanza del método y el monitoreo, y deben referir a un médico para diagnóstico y tratamiento [2], [3]."
+    },
+    {
+      "id": 152,
+      "pregunta": "Para un ciclo de duración promedio (hasta 35 días) con un PBI de flujo sin cambios, ¿cuándo puede la pareja empezar a aplicar las Reglas de los Primeros Días (RPD) de forma segura para evitar el embarazo?",
+      "opciones": [
+        "A) A partir del primer ciclo de registro.",
+        "B) Después de identificar el PBI y 15 días de abstinencia.",
+        "C) Una vez que el patrón se ha confirmado en tres ciclos completos.",
+        "D) A partir del cuarto ciclo de registro.",
+        "E) Inmediatamente después de la menstruación."
+      ],
+      "respuestas_correctas": ["C", "D"],
+      "explicacion": "Si el PBI es de flujo en un ciclo promedio, se necesitan tres ciclos de registro para confirmar que el patrón no cambia. Las reglas (RPD) se aplican a partir del cuarto ciclo para garantizar la seguridad [4], [5]."
+    },
+    {
+      "id": 153,
+      "pregunta": "¿Cuáles son los tres criterios esenciales que se enseñan a los usuarios para la identificación de la Cúspide, aunque su fundamento científico no sea explicado?",
+      "opciones": [
+        "A) La ocurrencia de la ovulación y el inicio de la Progesterona alta.",
+        "B) Un patrón cambiante en desarrollo de duración variable que precede a la sensación resbalosa.",
+        "C) Es el último día de sensación resbalosa experimentado en la vulva.",
+        "D) Debe ser seguido por un cambio bien definido a una sensación 'no más resbalosa' (seca o pegajosa).",
+        "E) La elevación de la Temperatura Corporal Basal (TCB) al día siguiente."
+      ],
+      "respuestas_correctas": ["B", "C", "D"],
+      "explicacion": "A todos los usuarios del MOB se les deben enseñar los tres criterios para identificar la Cúspide: patrón cambiante, último día resbaloso, y cambio definido a no más resbaloso [6], [7], [8]."
+    },
+    {
+      "id": 154,
+      "pregunta": "La Regla 3 de los Primeros Días (RPD3) es 'Espere y vea'. ¿Por qué se debe esperar tres días de regreso al PBI antes de reanudar las relaciones sexuales, si la interrupción no progresó a Cúspide?",
+      "opciones": [
+        "A) Para permitir que el cuerpo lúteo se forme y se estabilice.",
+        "B) Para asegurar que los niveles de Estrógeno (E) que subieron se hayan estabilizado en el nivel bajo (basal) del PBI.",
+        "C) Para dar tiempo a que los espermatozoides que pudieron ingresar sean eliminados.",
+        "D) Para que la mujer confirme si el sangrado de goteo (spotting) se detiene.",
+        "E) Para que la Progesterona se eleve y cierre el cérvix."
+      ],
+      "respuestas_correctas": ["B"],
+      "explicacion": "La razón de la RPD3 es que la espera de tres días cuando el PBI retorna es crucial para asegurar que el nivel de Estrógeno se haya estabilizado a un nivel bajo y basal después de una fluctuación, confirmando la infertilidad [9], [10]."
+    },
+    {
+      "id": 155,
+      "pregunta": "¿Cuál es la función del Moco S (Moco cervical tipo S)?",
+      "opciones": [
+        "A) Proporcionar nutrición a los espermatozoides de alta calidad.",
+        "B) Formar canales para el transporte de espermatozoides hacia las criptas S.",
+        "C) Cristalizar en agujas paralelas (patrón de cristalización).",
+        "D) Ocluir el cérvix, impidiendo infecciones.",
+        "E) Licuar el tapón de moco G."
+      ],
+      "respuestas_correctas": ["A", "B", "C"],
+      "explicacion": "El Moco S se cristaliza en agujas paralelas y crea canales para que los espermatozoides lleguen a las criptas S, donde se almacenan y reciben alimento [11], [12], [13]."
+    },
+    {
+      "id": 156,
+      "pregunta": "Si un ciclo dura más de 35 días, y la mujer presenta un PBI de flujo sin cambios, ¿cuál es el origen de este flujo?",
+      "opciones": [
+        "A) Desprendimiento de la parte baja del tapón de moco G.",
+        "B) Es un flujo infeccioso crónico que requiere tratamiento.",
+        "C) Fluidificación y descamación de las células epiteliales de la pared vaginal.",
+        "D) Respuesta a niveles de estrógenos ligeramente elevados y constantes.",
+        "E) Secreción de moco P que no logra romper el tapón cervical."
+      ],
+      "respuestas_correctas": ["C", "D"],
+      "explicacion": "En ciclos largos (>35 días), el PBI de flujo es de origen vaginal, causado por la descamación de células de la pared vaginal en respuesta a niveles de estrógenos ligeramente elevados y constantes [14], [15], [16], [17]."
+    },
+    {
+      "id": 157,
+      "pregunta": "¿Qué requisitos debe cumplir un sangrado uterino para ser clasificado como 'Menstruación' (Regla)?",
+      "opciones": [
+        "A) Debe durar entre 3 y 7 días.",
+        "B) Debe haber sido precedido por la identificación de una Cúspide.",
+        "C) Debe ser el resultado de la caída de los niveles de Progesterona y Estrógeno después de la ovulación.",
+        "D) Debe ser un sangrado abundante (bolita rellena).",
+        "E) Debe presentarse entre 11 y 16 días después de la Cúspide."
+      ],
+      "respuestas_correctas": ["B", "C", "E"],
+      "explicacion": "La Menstruación es un sangrado que ocurre entre 11 y 16 días después de una Cúspide identificada, siendo el resultado de la caída hormonal posterior a la ovulación [18], [19], [20], [21], [22]."
+    },
+    {
+      "id": 158,
+      "pregunta": "En un ciclo fértil normal, ¿cuál es la duración máxima que puede tener la Fase Lútea (desde la Cúspide hasta el inicio de la menstruación) si no ha ocurrido embarazo?",
+      "opciones": [
+        "A) 10 días (Fase Lútea Corta).",
+        "B) 14 días (promedio).",
+        "C) 16 días.",
+        "D) 18 días.",
+        "E) Máximo 11 días."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "La Fase Lútea en un ciclo fértil tiene una duración de 11 a 16 días. Si es más corta, indica un ciclo infértil. Si es más larga (más de 16 días), indica posible embarazo [23], [24]."
+    },
+    {
+      "id": 159,
+      "pregunta": "Según la simbología de graficación del MOB, ¿cómo se registra un día de sangrado menstrual abundante ('fuerte sangrado menstrual')?",
+      "opciones": [
+        "A) Tres puntos (goteo).",
+        "B) Círculo con una 'X'.",
+        "C) Bolita rellena (negra) y color rojo.",
+        "D) El palito vertical (|).",
+        "E) El signo igual (=)."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "El sangrado menstrual abundante se registra con el símbolo de bolita rellena (círculo relleno) y el color rojo [25], [26]."
+    },
+    {
+      "id": 160,
+      "pregunta": "Según la simbología de graficación, ¿cómo se registra un día de goteo o sangrado muy leve ('spotting')?",
+      "opciones": [
+        "A) Tres puntos (• • •) y color rojo o café.",
+        "B) Palito vertical.",
+        "C) Círculo sin relleno.",
+        "D) Letra R.",
+        "E) Bolita rellena."
+      ],
+      "respuestas_correctas": ["A"],
+      "explicacion": "El sangrado de goteo (spotting) se registra con tres puntos (• • •) [27], [26]."
+    },
+    {
+      "id": 161,
+      "pregunta": "¿Qué elementos validan la base científica del Método de la Ovulación Billings®?",
+      "opciones": [
+        "A) Los más de 850,000 estudios hormonales patentados.",
+        "B) Las observaciones clínicas realizadas durante más de 50 años por los doctores John y Evelyn Billings.",
+        "C) La investigación del Profesor Erik Odeblad sobre la estructura y función del moco cervical.",
+        "D) El uso del Método de la Temperatura Corporal Basal (TCB) para confirmar la ovulación.",
+        "E) La alta efectividad en comparación con los métodos de barrera."
+      ],
+      "respuestas_correctas": ["A", "B", "C"],
+      "explicacion": "El método tiene una verificación científica con más de 850,000 estudios hormonales [28], el trabajo de los doctores Billings y los estudios sobre el moco cervical de Odeblad [29], [30]."
+    },
+    {
+      "id": 162,
+      "pregunta": "Durante la lactancia, ¿cuáles son los efectos de la Prolactina elevada sobre el sistema reproductivo?",
+      "opciones": [
+        "A) Suprime la liberación de FSH y LH.",
+        "B) Estimula la producción de Estrógeno.",
+        "C) Mantiene los niveles de Estrógeno bajos, prolongando la infertilidad.",
+        "D) Causa la elevación de la TCB.",
+        "E) Activa las Bolsas de Shaw para generar sequedad."
+      ],
+      "respuestas_correctas": ["A", "C"],
+      "explicacion": "La Prolactina suprime las hormonas ovulatorias (FSH y LH) y mantiene bajos los niveles de Estrógeno, lo cual prolonga la infertilidad [31], [32]."
+    },
+    {
+      "id": 163,
+      "pregunta": "Un Patrón Básico Infértil (PBI) combinado se caracteriza por:",
+      "opciones": [
+        "A) Ocurrir exclusivamente en ciclos menores a 35 días.",
+        "B) Ser una alternancia de días secos y días de flujo sin cambios.",
+        "C) Indicar niveles de estrógenos fluctuantes pero insuficientes para ovular.",
+        "D) Ser de corta duración (máximo 7 días).",
+        "E) Requerir 15 días de registro para su identificación."
+      ],
+      "respuestas_correctas": ["B", "C", "E"],
+      "explicacion": "El PBI combinado es la alternancia de días secos y días de flujo sin cambios, causado por fluctuaciones de estrógenos en ciclos largos. Se requieren dos semanas (15 días) para establecer un nuevo PBI en estos ciclos [33], [34], [35]."
+    },
+    {
+      "id": 164,
+      "pregunta": "La Regla 2 de los Primeros Días (RPD2) requiere que las relaciones sexuales en el PBI sean en noches alternas. ¿Qué principio fisiológico se protege con esta regla?",
+      "opciones": [
+        "A) La supervivencia del óvulo, que es de 24 horas.",
+        "B) La mujer pueda confirmar que el PBI permanece sin cambios al día siguiente.",
+        "C) El fluido seminal no oculte el inicio del moco fértil.",
+        "D) El esperma no sea sobrecargado.",
+        "E) La mujer pueda identificar el Patrón Cambiante en Desarrollo (PCD)."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "La relación en noche alterna permite que el fluido seminal desaparezca en 24 horas. Así, la mujer puede observar al día siguiente si el PBI persiste o si hubo un cambio (inicio de fertilidad) [36], [37], [38], [39], [40]."
+    },
+    {
+      "id": 165,
+      "pregunta": "Según la enseñanza del MOB, ¿cuáles son los requisitos esenciales para la fertilidad humana?",
+      "opciones": [
+        "A) Ovulación con buenos niveles hormonales.",
+        "B) Endometrio saludable y trompas de Falopio permeables.",
+        "C) Cérvix sano que responda a las hormonas.",
+        "D) Un PBI seco (|) bien establecido.",
+        "E) Espermatozoides sanos."
+      ],
+      "respuestas_correctas": ["A", "B", "C", "E"],
+      "explicacion": "Los requisitos de la fertilidad incluyen ovulación, esperma sano, endometrio saludable, trompas permeables, cérvix sano y una relación armoniosa [20], [41], [42]."
+    },
+    {
+      "id": 166,
+      "pregunta": "¿Qué efectos perjudiciales puede causar la anticoncepción hormonal prolongada en el cérvix, afectando el retorno a la fertilidad?",
+      "opciones": [
+        "A) Atrofia o daño de las criptas productoras de moco S y P.",
+        "B) Daño a las Bolsas de Shaw, impidiendo la desecación del moco.",
+        "C) Sequedad continua (ausencia de respuesta cervical) a pesar de la ovulación.",
+        "D) Disminución de la Progesterona en la fase lútea.",
+        "E) Inhibición permanente de la Hormona Luteinizante (LH)."
+      ],
+      "respuestas_correctas": ["A", "C"],
+      "explicacion": "Los anticonceptivos pueden atrofiar las criptas productoras de moco S y P, lo que se traduce en sequedad continua o falta de respuesta cervical, incluso después de que la ovulación regresa [43], [34]."
+    },
+    {
+      "id": 167,
+      "pregunta": "La enseñanza del MOB se rige por la 'exigencia con amor'. ¿Qué implica este principio en la relación instructor-usuaria?",
+      "opciones": [
+        "A) El instructor debe ser estricto y no permitir excusas por falta de registro.",
+        "B) Exigir información precisa en la gráfica y corregir errores en las anotaciones [44].",
+        "C) El amor también incluye corrección y una alta expectativa de cumplimiento [45], [46].",
+        "D) No juzgar a la usuaria si queda embarazada, pero ser exigente con las reglas.",
+        "E) Que la usuaria registre diariamente con símbolos y descripciones claras [44]."
+      ],
+      "respuestas_correctas": ["B", "C", "D", "E"],
+      "explicacion": "El amor implica exigencia [45]. Se debe exigir información precisa y corregir las anotaciones [44], [46]. El instructor no debe juzgar a la usuaria si queda embarazada, pero debe ser riguroso con la aplicación de las reglas, ya que la efectividad depende de esto [47]."
+    },
+    {
+      "id": 168,
+      "pregunta": "¿Qué patrones de sangrado o secreción en la gráfica del MOB deben hacer que el instructor recomiende inmediatamente una investigación médica?",
+      "opciones": [
+        "A) Sangrado intermenstrual (goteo o spotting) sin causa conocida.",
+        "B) Coágulos de sangre mayores que una tapa de gaseosa.",
+        "C) Sensación resbalosa o lubricante prolongada durante el PBI (que no progresa a Cúspide).",
+        "D) Una fase lútea de 12 días.",
+        "E) Sangrado que requiere cambiar 4 o más toallas higiénicas grandes al día."
+      ],
+      "respuestas_correctas": ["A", "B", "C", "E"],
+      "explicacion": "El goteo sin explicación, coágulos grandes, sangrado hemorrágico o resbalosidad prolongada son signos de posibles patologías (como el adenocarcinoma) y justifican una derivación médica [48], [49], [50]."
+    },
+    {
+      "id": 169,
+      "pregunta": "¿Qué evento, si ocurre después de que se ha marcado la Cúspide, obliga a la pareja a anular la Cúspide anterior y reanudar las observaciones?",
+      "opciones": [
+        "A) La aparición de un sangrado de goteo (spotting) el Día 2 post-Cúspide.",
+        "B) La aparición de sensación pegajosa o húmeda el Día 3 post-Cúspide.",
+        "C) La aparición de sensación resbalosa o lubricante en los Días 1, 2 o 3 post-Cúspide.",
+        "D) El inicio de la menstruación el Día 10 post-Cúspide.",
+        "E) La ocurrencia de una relación sexual durante el Día 1 post-Cúspide."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "La Cúspide es el último día de sensación resbalosa. Si esta sensación (que indica alta fertilidad por Moco P) retorna, la Cúspide anterior fue falsa y el ciclo debe reanudar la observación [51], [43], [52]."
+    },
+    {
+      "id": 170,
+      "pregunta": "El Patrón Cambiante en Desarrollo (PCD) es la progresión de los signos de fertilidad. ¿Qué lo caracteriza?",
+      "opciones": [
+        "A) Un patrón sin cambios que dura al menos 15 días.",
+        "B) Debe ser una sensación que asciende como una montaña (de menos a más fértil).",
+        "C) Termina con la identificación de la sensación resbalosa o lubricante.",
+        "D) Es de duración variable (aproximadamente 2 a 7 días).",
+        "E) Incluye días secos intercalados con flujo resbaloso."
+      ],
+      "respuestas_correctas": ["B", "C", "D"],
+      "explicacion": "El PCD es la progresión ascendente de signos de fertilidad, que culmina con la sensación resbalosa, es de duración variable [53], [54], [55]."
+    },
+    {
+      "id": 171,
+      "pregunta": "¿Qué función cumple el Moco G (Moco cervical tipo G) durante el Patrón Básico Infértil (PBI)?",
+      "opciones": [
+        "A) Sella y ocluye el cérvix, impidiendo el ingreso de espermatozoides.",
+        "B) Permite que los espermatozoides sobrevivan en el ambiente ácido vaginal.",
+        "C) Es el tapón grueso que protege el tracto reproductivo de infecciones.",
+        "D) Es estimulado por altos niveles de Estrógeno.",
+        "E) Causa la sensación de humedad sin moco visible."
+      ],
+      "respuestas_correctas": ["A", "C"],
+      "explicacion": "El Moco G (G-) sella el cérvix durante la infertilidad, formando un tapón grueso que impide el ingreso de espermatozoides y protege contra infecciones [56], [11], [57]."
+    },
+    {
+      "id": 172,
+      "pregunta": "En un ciclo corto (que no presenta Patrón Básico Infértil, PBI), ¿cuándo se abre la ventana de fertilidad?",
+      "opciones": [
+        "A) Después de la identificación de la Cúspide.",
+        "B) Después de que el sangrado menstrual ha terminado por completo.",
+        "C) Durante el sangrado menstrual o inmediatamente después, sin PBI.",
+        "D) Si la ovulación ocurre tan pronto como el Día 5 del ciclo.",
+        "E) Si el ciclo no supera los 21 días."
+      ],
+      "respuestas_correctas": ["C", "D"],
+      "explicacion": "En ciclos cortos, la ventana de fertilidad puede abrirse durante el sangrado o inmediatamente después, sin PBI. La ovulación puede ocurrir tan pronto como el Día 5 [58], [40]."
+    },
+    {
+      "id": 173,
+      "pregunta": "Para la pareja que desea lograr el embarazo, ¿cuáles de los siguientes son los días de máxima oportunidad para la concepción?",
+      "opciones": [
+        "A) Los días de PBI seco.",
+        "B) Los días de sensación resbalosa o lubricante.",
+        "C) El Día Cúspide y durante uno o dos días después de la Cúspide.",
+        "D) El tercer día post-Cúspide.",
+        "E) Noches alternas durante la fase preovulatoria."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "El tiempo óptimo para la concepción es durante la sensación resbalosa y el Día Cúspide y uno o dos días después, concentrando las relaciones en este tiempo de máxima fertilidad [59], [60], [61], [62]."
+    },
+    {
+      "id": 174,
+      "pregunta": "¿Por qué se insiste en que la mujer debe estar en posición vertical y despierta al momento de la observación o al tener relaciones sexuales en el PBI (Regla 2)?",
+      "opciones": [
+        "A) Para permitir que el moco escurra y la sensación se perciba correctamente en la vulva.",
+        "B) Para evitar que la progesterona se active por el descanso.",
+        "C) Porque al estar acostada (horizontal), el moco es albergado internamente por la vagina.",
+        "D) La posición vertical acelera el proceso de fertilización.",
+        "E) Para ser consciente del PBI al momento de la relación."
+      ],
+      "respuestas_correctas": ["A", "C", "E"],
+      "explicacion": "La mujer debe estar de pie o en posición vertical y consciente de su PBI. Cuando está acostada, el moco es albergado y no escurre, lo que hace que la observación sea imprecisa o que se pierda la conciencia del PBI [63], [64]."
+    },
+    {
+      "id": 175,
+      "pregunta": "¿Cuál es la duración normal que puede tener el Patrón Cambiante en Desarrollo (PCD) de los signos de fertilidad, hasta que se identifica la Cúspide?",
+      "opciones": [
+        "A) Generalmente 2 o 3 días.",
+        "B) Es de duración variable, aproximadamente 2 a 7 días.",
+        "C) En un ciclo corto, puede ser de 1 día.",
+        "D) En un ciclo largo, puede durar más de 10 días.",
+        "E) Exactamente 6 días, para garantizar la supervivencia del esperma."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "El patrón cambiante en desarrollo es de duración variable [7]. Aunque se menciona que podría ser de 2 a 7 días, puede ser más corto, especialmente en ciclos muy cortos [53], [65]."
+    },
+    {
+      "id": 176,
+      "pregunta": "Identifique las afirmaciones correctas sobre el Patrón Básico Infértil (PBI) de sequedad y de flujo.",
+      "opciones": [
+        "A) El PBI seco se identifica en el primer ciclo de registro.",
+        "B) El PBI de flujo en un ciclo promedio requiere tres ciclos para aplicar reglas.",
+        "C) El PBI seco (|) siempre es infértil.",
+        "D) Ambos patrones son una indicación de que los ovarios no están activos.",
+        "E) Si hay PBI seco y la mujer ve moco, debe registrar el moco (bolita) y no la sequedad."
+      ],
+      "respuestas_correctas": ["A", "B", "C", "D", "E"],
+      "explicacion": "El PBI seco puede identificarse en el primer ciclo [4], [3], es siempre infértil [66], [57], e indica ovarios inactivos [57]. Si la mujer ve moco, debe registrar la apariencia más fértil. El PBI de flujo en ciclo promedio requiere 3 ciclos para aplicar RPD [5]."
+    },
+    {
+      "id": 177,
+      "pregunta": "¿Qué evento debe preceder a un sangrado uterino para que este sea considerado 'Menstruación' (Regla) y no un sangrado de retiro o rompimiento?",
+      "opciones": [
+        "A) Un conteo de 3 días post-Cúspide.",
+        "B) El inicio del Patrón Básico Infértil (PBI).",
+        "C) La caída de los niveles de Estrógeno (E).",
+        "D) La identificación de la Cúspide.",
+        "E) La ocurrencia de una ovulación (con formación de cuerpo lúteo)."
+      ],
+      "respuestas_correctas": ["D", "E"],
+      "explicacion": "Para que un sangrado sea Menstruación, debe ser precedido por una ovulación y la consecuente Cúspide, indicando que el ciclo fue ovulatorio [20], [21], [22]."
+    },
+    {
+      "id": 178,
+      "pregunta": "Según las directrices de Won Colombia, ¿cuál es el número máximo de usuarias que un instructor debe tener en estado activo en la plataforma?",
+      "opciones": [
+        "A) 5 usuarias.",
+        "B) 7 usuarias (si no tiene otra ocupación).",
+        "C) 10 usuarias.",
+        "D) No hay límite, mientras se brinde atención de calidad.",
+        "E) 15 usuarias."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "La plataforma permite que un instructor tenga habilitados o en estado activo un máximo de 10 usuarios. Es un error cargar con demasiadas usuarias [67]."
+    },
+    {
+      "id": 179,
+      "pregunta": "¿En qué fase o momento del ciclo ocurre el Patrón Básico Infértil (PBI)?",
+      "opciones": [
+        "A) Exclusivamente en la fase lútea (post-Cúspide).",
+        "B) Solamente en la fase post-píldora.",
+        "C) Solamente en la fase preovulatoria (antes de la ovulación).",
+        "D) Durante la menstruación.",
+        "E) Antes de que la mujer ovule (si lo hace)."
+      ],
+      "respuestas_correctas": ["C", "E"],
+      "explicacion": "El PBI ocurre solamente en la fase preovulatoria (antes de la ovulación). El patrón de infertilidad después de la Cúspide no se clasifica como PBI [68], [69], [70], [71]."
+    },
+    {
+      "id": 180,
+      "pregunta": "¿Cuál es el momento en que se espera que ocurra el Sangrado de Implantación, si ha habido concepción?",
+      "opciones": [
+        "A) Justo antes de la ovulación.",
+        "B) Alrededor de 6 a 12 días después de la Cúspide.",
+        "C) Coincidiendo con el día esperado de la menstruación.",
+        "D) Durante el Día Cúspide.",
+        "E) A los 15 días post-Cúspide."
+      ],
+      "respuestas_correctas": ["B"],
+      "explicacion": "El sangrado de implantación es un sangrado fisiológico que puede ocurrir de 6 a 12 días después de la fecundación [72]."
+    },
+    {
+      "id": 181,
+      "pregunta": "¿Cuáles son los beneficios que el MOB aporta a la vida conyugal, además de la regulación de la fertilidad?",
+      "opciones": [
+        "A) Fortalecimiento de la comunicación y el diálogo conyugal.",
+        "B) Aprendizaje del amor conyugal y la abstinencia periódica.",
+        "C) Transformación de la relación, promoviendo el conocimiento mutuo.",
+        "D) Eliminación total de la necesidad de abstinencia.",
+        "E) Concentración del acto sexual en los días infértiles."
+      ],
+      "respuestas_correctas": ["A", "B", "C"],
+      "explicacion": "El MOB es un método que se basa en la comunicación [73] y que transforma la relación, siendo un 'complemento perfecto' al amor conyugal, fomentando el conocimiento y la intimidad en los tiempos de espera [74], [75]."
+    },
+    {
+      "id": 182,
+      "pregunta": "En el PBI, si la pareja tiene relaciones sexuales, ¿cómo se registra el día siguiente si se desea posponer el embarazo?",
+      "opciones": [
+        "A) Con el símbolo de relación (R).",
+        "B) Con el símbolo 'O' (Día No Disponible para Relaciones).",
+        "C) Con el símbolo de infertilidad post-Cúspide (=).",
+        "D) Se ignora la observación debido al fluido seminal.",
+        "E) Se utiliza este símbolo porque el fluido seminal puede confundir el patrón con un inicio de fertilidad."
+      ],
+      "respuestas_correctas": ["B", "E"],
+      "explicacion": "Al día siguiente de una relación sexual en el PBI, se usa el símbolo 'O' (Día No Disponible) porque la mujer notará un flujo o sensación que podría ser fluido seminal o el comienzo de la fertilidad, y no puede distinguirlos [76], [77]."
+    },
+    {
+      "id": 183,
+      "pregunta": "En la Fase Lútea (post-Cúspide), si la pareja tiene relaciones sexuales, ¿cómo debe registrarse el día siguiente, si la fertilidad ya terminó?",
+      "opciones": [
+        "A) Se registra con el símbolo 'O' (Día No Disponible).",
+        "B) Se utiliza el símbolo de infertilidad de fase lútea (=) o 'I'.",
+        "C) Se utiliza el símbolo 'R' (Relación) al lado del símbolo de infertilidad.",
+        "D) El fluido seminal se ignora, ya que la fertilidad terminó.",
+        "E) Se registra con el símbolo de la sensación experimentada (seca, mojada, etc.)."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "En la fase lútea, la fertilidad ha terminado. Aunque la mujer sienta humedad, se registra con el símbolo de infertilidad (=) [78], y se puede añadir el símbolo 'R' para la relación [76]."
+    },
+    {
+      "id": 184,
+      "pregunta": "¿Cuándo, en el ciclo de la mujer, puede ocurrir una ovulación múltiple (liberación de más de un óvulo)?",
+      "opciones": [
+        "A) Solamente durante la Menstruación.",
+        "B) Siempre en el mismo día, junto al primer óvulo.",
+        "C) Dentro de las 24 horas siguientes a la primera ovulación.",
+        "D) En días separados, siempre y cuando no se exceda la fase lútea.",
+        "E) Solamente si el cérvix está abierto por más de 5 días."
+      ],
+      "respuestas_correctas": ["C"],
+      "explicacion": "Si ocurre una ovulación múltiple, la liberación del segundo óvulo debe ocurrir dentro de las 24 horas siguientes a la primera ovulación, ya que el cérvix se cierra poco después [79]."
+    },
+    {
+      "id": 185,
+      "pregunta": "¿Qué acción debe tomar el instructor si la usuaria reporta sensación resbalosa o lubricante prolongada durante el PBI o en la Fase Lútea?",
+      "opciones": [
+        "A) Indicar a la pareja que la fertilidad se ha extendido, sin preocupación.",
+        "B) Asumir que la usuaria está haciendo exploraciones internas (tocando el moco).",
+        "C) Sugerir una investigación médica por patrones de moco anormales (posible patología).",
+        "D) Preguntarle a la usuaria si ha usado lubricantes o métodos de barrera.",
+        "E) Anular la Cúspide y reiniciar el conteo."
+      ],
+      "respuestas_correctas": ["C", "D"],
+      "explicacion": "La resbalosidad prolongada es un patrón anormal que puede indicar manipulación [80] o una patología médica (como el adenocarcinoma), por lo que se recomienda la derivación [48]."
+    },
+    {
+      "id": 186,
+      "pregunta": "¿Cuál fue la principal contribución del Profesor Erik Odeblad a la validación científica del MOB?",
+      "opciones": [
+        "A) Establecer la duración de la Fase Lútea (11-16 días).",
+        "B) El estudio de la estructura y la función de los diferentes tipos de moco cervical (G, L, S, P).",
+        "C) La explicación de cómo el moco G sella el cérvix en momentos de infertilidad.",
+        "D) El desarrollo de la tecnología para la TCB.",
+        "E) La explicación de cómo el moco P genera la sensación de resbalosidad."
+      ],
+      "respuestas_correctas": ["B", "C", "E"],
+      "explicacion": "Odeblad estudió el moco cervical, identificando los tipos G, L, S y P [11], explicando cómo el Moco G sella el cérvix [81] y cómo el Moco P causa la intensa sensación de resbalosidad [11]."
+    },
+    {
+      "id": 187,
+      "pregunta": "Si en un ciclo largo se establece un PBI combinado (alternancia de seco y flujo sin cambios), ¿cómo debe aplicar la pareja las reglas?",
+      "opciones": [
+        "A) Solo pueden tener relaciones en los días de sequedad (|).",
+        "B) Se aplica la Regla 2 (noches alternas) tanto a los días secos como a los días de flujo sin cambios.",
+        "C) Se aplica la Regla 3 (Espere y vea) ante cualquier cambio en el patrón sin cambios.",
+        "D) La pareja debe abstenerse hasta que la ovulación ocurra.",
+        "E) El PBI combinado solo se grafica con el símbolo igual (=)."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "Si se establece el PBI (seco o de flujo/combinado), se aplica la RPD2 (noches alternas) [82]. La RPD3 se aplica ante cualquier interrupción o cambio que no forme parte del patrón sin cambios [83]."
+    },
+    {
+      "id": 188,
+      "pregunta": "Si una mujer ha confirmado un PBI de flujo sin cambios, ¿qué símbolos se utilizan para representarlo en la gráfica?",
+      "opciones": [
+        "A) Círculo relleno (•).",
+        "B) El signo igual (=).",
+        "C) La estampilla de color amarillo.",
+        "D) La línea vertical (|).",
+        "E) El círculo vacío (o)."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "El PBI de flujo sin cambios se representa con el signo igual (=) o la estampilla amarilla [69], [84], [85]."
+    },
+    {
+      "id": 189,
+      "pregunta": "¿En qué etapas de la vida reproductiva de la mujer se aplica el Método de la Ovulación Billings®?",
+      "opciones": [
+        "A) Únicamente durante el ciclo menstrual regular.",
+        "B) Menarquia y adolescencia.",
+        "C) Lactancia y destete.",
+        "D) Premenopausia.",
+        "E) Post-anticoncepción hormonal."
+      ],
+      "respuestas_correctas": ["B", "C", "D", "E"],
+      "explicacion": "El MOB es universal y se aplica a lo largo de todo el continuum reproductivo de la mujer, incluyendo menarquia, lactancia, premenopausia y pospíldora, ya que se basa en la identificación diaria de patrones [86], [10]."
+    },
+    {
+      "id": 190,
+      "pregunta": "En un ciclo promedio (hasta 35 días), si el PBI es interrumpido por un día de humedad que luego retorna a la sequedad, ¿cuáles son los pasos a seguir?",
+      "opciones": [
+        "A) Aplicar inmediatamente la Regla de la Cúspide, asumiendo una ovulación.",
+        "B) Aplicar la Regla 3 ('Espere y vea'), absteniéndose de relaciones.",
+        "C) Esperar tres días de regreso al PBI antes de reanudar las relaciones sexuales en la cuarta noche.",
+        "D) Continuar con las relaciones en noches alternas, ya que la interrupción fue solo un día.",
+        "E) Registrar el día de humedad con el símbolo 'O'."
+      ],
+      "respuestas_correctas": ["B", "C", "E"],
+      "explicacion": "La interrupción requiere la aplicación de la RPD3 (Espere y vea), absteniéndose. Si el PBI retorna, se cuentan 3 días de PBI antes de reanudar la RPD2 en la cuarta noche. El día de la interrupción se puede marcar como 'O' [87], [10], [83]."
+    },
+    {
+      "id": 191,
+      "pregunta": "¿Por qué se considera que la Fase Lútea (post-Cúspide) es una fase de infertilidad absoluta?",
+      "opciones": [
+        "A) La Progesterona se eleva, lo que causa la desecación del moco y el cierre del cérvix con Moco G+.",
+        "B) El óvulo tiene un tiempo de supervivencia máximo de 24 horas y ya ha muerto.",
+        "C) La ovulación no puede volver a ocurrir en ese ciclo (salvo raras excepciones).",
+        "D) La mujer siempre se siente seca y pegajosa.",
+        "E) Ya no hay producción de moco S ni P."
+      ],
+      "respuestas_correctas": ["A", "B", "C"],
+      "explicacion": "La infertilidad post-Cúspide es absoluta porque el óvulo muere [88], [89], la Progesterona cierra el cérvix con Moco G+ [90] y, científicamente, una ovulación múltiple sólo ocurre dentro de las 24 horas de la primera [89]."
+    },
+    {
+      "id": 192,
+      "pregunta": "Si una mujer consume anticonceptivos de emergencia (píldora del día después) después de una relación sexual, ¿cuáles son los posibles mecanismos de acción para prevenir el embarazo?",
+      "opciones": [
+        "A) Causar un aborto temprano (contraceptivo).",
+        "B) Impedir la ovulación si aún no ha ocurrido.",
+        "C) Alterar el endometrio para impedir la implantación.",
+        "D) Suprimir completamente los niveles de Estrógeno.",
+        "E) Espesar el moco cervical inmediatamente."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "Los anticonceptivos de emergencia pueden funcionar como anticonceptivos (impidiendo la ovulación si aún no ha ocurrido) o como contraceptivos (alterando el endometrio para impedir la implantación) [91]."
+    },
+    {
+      "id": 193,
+      "pregunta": "La Regla de la Cúspide establece que la mujer es infértil a partir de la mañana del Día 4 post-Cúspide. ¿Cuál es el argumento científico de este conteo de 3 días?",
+      "opciones": [
+        "A) La Progesterona tarda 72 horas en cerrar el cérvix.",
+        "B) La ovulación puede ocurrir en el Día Cúspide, al día siguiente (Día 1) o hasta el segundo día después (Día 2).",
+        "C) El óvulo sobrevive un máximo de 24 horas, lo que se considera en el Día 3.",
+        "D) La vida del espermatozoide se extiende por 3 días más después de la Cúspide.",
+        "E) Permite que el tapón de Moco G+ se forme completamente."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "El óvulo vive 24 horas. Los 3 días post-Cúspide consideran la variabilidad del momento de la ovulación (que puede ocurrir hasta 48 horas después de la Cúspide) y la vida del óvulo [92], [88], [89]."
+    },
+    {
+      "id": 194,
+      "pregunta": "Una vez que una mujer lactante retorna a la fertilidad (identificando Cúspide y Menstruación), ¿qué debe hacer con respecto a su Patrón Básico Infértil (PBI) anterior?",
+      "opciones": [
+        "A) Asumir que el PBI será el mismo y empezar a aplicar las reglas.",
+        "B) Debe volver a reconocer y registrar su PBI, ya que este puede haber cambiado.",
+        "C) Si el PBI es de flujo, debe registrar tres ciclos para confirmar el patrón y aplicar reglas.",
+        "D) Solo necesita 15 días de registro para identificar el nuevo PBI, si es un ciclo largo.",
+        "E) Aplicar inmediatamente la Regla de la Cúspide."
+      ],
+      "respuestas_correctas": ["B", "C"],
+      "explicacion": "Una vez que la lactancia retorna a la fertilidad, el PBI anterior ya no es válido. La mujer debe volver a reconocer su PBI. Si es de flujo, debe registrar tres ciclos para confirmarlo [93], [94]."
+    },
+    {
+      "id": 195,
+      "pregunta": "¿Qué indicadores de un sangrado menstrual se consideran anormales o posiblemente hemorrágicos, requiriendo atención médica?",
+      "opciones": [
+        "A) Coágulos de sangre mayores que una tapa de gaseosa.",
+        "B) Un sangrado de 3 a 7 días de duración.",
+        "C) La necesidad de cambiar 4 o más toallas higiénicas grandes al día.",
+        "D) Sangrado de color café o rosado.",
+        "E) Goteo (spotting) al final de la fase lútea."
+      ],
+      "respuestas_correctas": ["A", "C"],
+      "explicacion": "Coágulos grandes (más que una tapa de gaseosa) o un sangrado que requiere cambiar 4 o más toallas higiénicas grandes al día son signos de hemorragia o patología y deben ser consultados [49], [50], [26]."
+    },
+    {
+      "id": 196,
+      "pregunta": "¿Es posible que una mujer se sienta resbalosa o lubricante en la vulva, pero vea poco o ningún moco visible?",
+      "opciones": [
+        "A) No, porque la sensación siempre se correlaciona con la apariencia abundante.",
+        "B) Sí, la sensación es el indicador más importante, no la apariencia.",
+        "C) Sí, porque el Moco P (responsable de la resbalosidad) a menudo no es visible.",
+        "D) No, ya que en este caso podría estar haciendo exploraciones internas (tocando el moco).",
+        "E) Sí, y debe registrar la sensación de resbalosa, ya que es el indicador más fértil."
+      ],
+      "respuestas_correctas": ["B", "C", "E"],
+      "explicacion": "Sí es posible. El moco P causa la sensación resbalosa, a menudo sin moco visible, pero la sensación es el indicador más importante y debe registrarse como la sensación más fértil del día [95], [96]."
+    },
+    {
+      "id": 197,
+      "pregunta": "Si el instructor ha preinscrito a una usuaria en la plataforma, pero esta no ha completado el proceso, ¿qué debe haber fallado y qué consecuencia tiene?",
+      "opciones": [
+        "A) La usuaria no diligenció el link para aceptar el tratamiento de datos personales.",
+        "B) La usuaria no ha solicitado sus credenciales de acceso (usuario y clave).",
+        "C) El instructor no puede visualizar la usuaria en su lista de parejas activas.",
+        "D) La usuaria no ha iniciado sus anotaciones en el primer ciclo.",
+        "E) El instructor debe terminar el proceso para que la usuaria esté activa."
+      ],
+      "respuestas_correctas": ["A", "C"],
+      "explicacion": "La usuaria debe completar el link para la aceptación del tratamiento de datos. Si no lo hace, el instructor no puede verla en la plataforma, lo que indica un registro incompleto [97], [98]."
+    },
+    {
+      "id": 198,
+      "pregunta": "Al revisar la gráfica, ¿por qué es tan importante que el instructor se comporte como un 'detective' y cuestione las descripciones de la usuaria?",
+      "opciones": [
+        "A) Para asegurarse de que no haya errores en los símbolos.",
+        "B) Para que la usuaria use las mismas palabras para describir la misma sensación (homologación).",
+        "C) Para asegurarse de que la usuaria no confunda el fluido seminal con el moco cervical.",
+        "D) Para evitar que un juego de palabras diferente confunda la interpretación de la gráfica.",
+        "E) Para garantizar que las anotaciones son precisas y no se está alterando el PBI."
+      ],
+      "respuestas_correctas": ["B", "D", "E"],
+      "explicacion": "La exigencia implica cuestionar las palabras [99], [100], [101]. Es clave que la usuaria use la misma palabra para la misma sensación (homologación), ya que si cambia las palabras, la interpretación del instructor se confunde, incluso si la sensación es la misma."
+    },
+    {
+      "id": 199,
+      "pregunta": "La Regla 1 de los Primeros Días (RPD1) es evitar las relaciones sexuales durante los días de sangrado menstrual abundante. ¿Cuáles son las justificaciones para esta regla?",
+      "opciones": [
+        "A) El sangrado podría ocultar el inicio del moco cervical fértil.",
+        "B) La ovulación puede ocurrir tan pronto como el Día 5 del ciclo.",
+        "C) El contacto genital puede provocar infecciones debido a la apertura del cérvix.",
+        "D) Por higiene.",
+        "E) Para evitar la sobrecarga de Estrógeno."
+      ],
+      "respuestas_correctas": ["A", "B", "C", "D"],
+      "explicacion": "La RPD1 se aplica porque el sangrado puede ocultar la fase fértil [40], la ovulación temprana [41], e incluye razones de higiene y prevención de infecciones [40]."
+    },
+    {
+      "id": 200,
+      "pregunta": "El sangrado que se presenta sin haber sido precedido por una Cúspide se denomina Sangrado de Retiro o Rompimiento. ¿Qué fenómeno hormonal causa este sangrado?",
+      "opciones": [
+        "A) La caída de los niveles de Progesterona (P).",
+        "B) La caída de los niveles de Estrógeno (E).",
+        "C) La caída de los niveles de Prolactina.",
+        "D) El aumento de la LH sin ruptura folicular (LUF).",
+        "E) Es un sangrado causado por el desprendimiento del endometrio por falta de soporte hormonal."
+      ],
+      "respuestas_correctas": ["B", "E"],
+      "explicacion": "El sangrado de retiro o rompimiento es causado por la caída de Estrógeno en un ciclo anovulatorio. Este descenso provoca el desprendimiento del endometrio por falta de soporte hormonal [19], [102], [103]."
+    }
+  ]
+}
